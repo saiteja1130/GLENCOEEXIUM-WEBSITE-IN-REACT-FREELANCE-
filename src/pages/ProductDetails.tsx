@@ -2,6 +2,7 @@ import { useParams, Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { products } from '../data';
 import { ChevronRight, ShieldCheck, Box, Leaf, ArrowLeft, Send } from 'lucide-react';
+import { PageBanner } from '../components/PageBanner';
 
 export function ProductDetails() {
   const { id } = useParams<{ id: string }>();
@@ -19,7 +20,12 @@ export function ProductDetails() {
   }
 
   return (
-    <div className="pt-32 pb-20">
+    <div className="pb-20">
+      <PageBanner 
+        title={product.name} 
+        breadcrumb="Product Details" 
+        bgImage="/images/Page%20Banner.png" 
+      />
       <div className="container-custom px-6">
         <Link to="/products" className="inline-flex items-center gap-2 text-earth-500 hover:text-brand-600 mb-12 group transition-colors">
           <ArrowLeft size={20} className="group-hover:-translate-x-1 transition-transform" />
@@ -118,7 +124,12 @@ export function ProductDetails() {
                 Inquire Now
                 <Send size={20} className="ml-2 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </Link>
-              <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" className="btn btn-outline border-earth-200 text-earth-700 font-bold tracking-tight px-10 py-5 text-lg w-full sm:w-auto">
+              <a 
+                href={`https://wa.me/919876543210?text=Hi! I would like to inquire about the ${encodeURIComponent(product.name)} from Glencoeexium.`} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="btn btn-outline border-earth-200 text-earth-700 font-bold tracking-tight px-10 py-5 text-lg w-full sm:w-auto"
+              >
                 WhatsApp Inquiry
               </a>
             </div>

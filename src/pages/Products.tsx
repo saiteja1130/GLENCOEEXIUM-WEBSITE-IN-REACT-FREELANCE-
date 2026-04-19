@@ -2,16 +2,17 @@ import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { products } from '../data';
 import { ArrowRight, BadgeCheck } from 'lucide-react';
+import { PageBanner } from '../components/PageBanner';
 
 export function Products() {
   return (
     <div className="pb-24">
+      <PageBanner 
+        title="Our Products" 
+        breadcrumb="Our Products" 
+        bgImage="/images/Page%20Banner.png" 
+      />
       <div className="container-custom px-6">
-        <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
-          <span className="tag-organic">Premium Catalogue</span>
-          <h1 className="text-5xl font-bold text-brand-600">Our Organic Portfolio</h1>
-          <p className="text-lg text-earth-500 font-medium leading-relaxed">High-performance natural fertilizers and organic derivatives processed with precision for the global market.</p>
-        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
           {products.map((product, i) => (
@@ -27,7 +28,7 @@ export function Products() {
                   <img
                     src={product.image}
                     alt={product.name}
-                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-transform duration-700 group-hover:scale-110"
+                    className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"
                   />
                   <div className="absolute top-4 left-4">

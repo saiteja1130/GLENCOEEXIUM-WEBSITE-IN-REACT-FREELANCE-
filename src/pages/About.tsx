@@ -1,36 +1,81 @@
-import { motion } from 'motion/react';
 import { Shield, Leaf, Globe, Award, Target, Users } from 'lucide-react';
+import { PageBanner } from '../components/PageBanner';
 
 export function About() {
   return (
     <div className="pb-24">
+      <PageBanner 
+        title="About Us" 
+        breadcrumb="About Us" 
+        bgImage="/images/Page%20Banner.png" 
+      />
       {/* Hero */}
-      <section className="container-custom px-6 mb-24">
-        <div className="grid lg:grid-cols-2 gap-16 items-center pt-12">
-          <div className="space-y-8">
-            <span className="tag-organic">Global Organic Exporters</span>
-            <h1 className="text-5xl md:text-6xl font-bold text-brand-600 leading-tight">
-              A Journey of Organic Transformation.
-            </h1>
-            <p className="text-xl text-earth-500 leading-relaxed font-medium">
-              Founded on the principles of sustainability and traditional agricultural wisdom, Glencoeexium has grown from a regional producer to a trusted global exporter of premium organic fertilizers.
-            </p>
-            <div className="flex items-center gap-6">
-              <div className="flex -space-x-3">
-                {[1, 2, 3, 4].map(i => (
-                  <img key={i} src={`https://i.pravatar.cc/100?img=${i+10}`} className="w-12 h-12 rounded-full border-2 border-white object-cover grayscale" referrerPolicy="no-referrer" />
-                ))}
+      <section className="relative  pb-20 mb-24 overflow-hidden bg-earth-50 border-b border-earth-100">
+        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-brand-100/40 rounded-full blur-[100px] translate-x-1/3 -translate-y-1/2 pointer-events-none"></div>
+        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-yellow-100/30 rounded-full blur-[80px] -translate-x-1/2 translate-y-1/2 pointer-events-none"></div>
+
+        <div className="container-custom px-6 relative z-10">
+          <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+            
+            {/* Left Content */}
+            <div className="space-y-8">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-brand-100 shadow-sm">
+                <span className="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+                <span className="text-xs font-bold text-earth-600 uppercase tracking-widest text-[10px]">Global Organic Exporters</span>
               </div>
-              <p className="text-sm text-earth-400 font-bold uppercase tracking-wider">Joined by 500+ global partners</p>
+              
+              <h1 className="text-5xl md:text-6xl lg:text-7xl font-display font-bold text-earth-900 leading-[1.1] tracking-tight">
+                A Journey of <br />
+                <span className="text-brand-600 relative inline-block mt-2">
+                  Organic Transformation.
+                  <svg className="absolute w-full h-3 -bottom-1 left-0 text-brand-200 -z-10" viewBox="0 0 100 10" preserveAspectRatio="none">
+                    <path d="M0 5 Q 50 10 100 5" stroke="currentColor" strokeWidth="8" fill="none" />
+                  </svg>
+                </span>
+              </h1>
+              
+              <p className="text-lg md:text-xl text-earth-600 leading-relaxed max-w-lg">
+                Founded on the principles of sustainability and traditional agricultural wisdom, Glencoeexium has grown from a regional producer to a trusted global exporter of premium organic fertilizers.
+              </p>
+              
+              <div className="flex items-center gap-5 pt-4">
+                <div className="flex -space-x-4">
+                  {[1, 2, 3, 4].map(i => (
+                    <img key={i} src={`https://i.pravatar.cc/100?img=${i+20}`} className="w-14 h-14 rounded-full border-4 border-earth-50 object-cover shadow-sm" referrerPolicy="no-referrer" />
+                  ))}
+                  <div className="w-14 h-14 rounded-full border-4 border-earth-50 bg-earth-100 flex items-center justify-center text-xs font-bold text-earth-600 z-10">+</div>
+                </div>
+                <div>
+                  <p className="text-earth-900 font-bold">500+ Partners</p>
+                  <p className="text-sm text-earth-500">Across the globe</p>
+                </div>
+              </div>
             </div>
-          </div>
-          <div className="relative pr-8">
-            <div className="relative w-full aspect-[4/5] bg-brand-400 rounded-[24px] overflow-hidden shadow-[20px_20px_0_theme(colors.brand.100)]">
-              <img src="https://images.unsplash.com/photo-1592919016327-51968d9d5ca4?auto=format&fit=crop&q=80&w=800" className="w-full h-full object-cover grayscale opacity-70" referrerPolicy="no-referrer" />
-            </div>
-            <div className="absolute -bottom-8 -left-8 bg-brand-600 text-white p-8 rounded-2xl shadow-xl">
-              <p className="text-4xl font-bold tracking-tight">15+</p>
-              <p className="text-[10px] opacity-80 uppercase tracking-[0.2em] font-bold">Years Experience</p>
+
+            {/* Right Image Composition */}
+            <div className="relative pl-6 lg:pl-0 lg:pr-6 pt-10 lg:pt-0">
+              {/* Main Image */}
+              <div className="relative z-10 w-full aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-white">
+                <img 
+                  src="/images/Natural%20Fertilizers.png" 
+                  alt="Organic Solutions"
+                  className="w-full h-full object-cover transition-transform duration-700 hover:scale-105" 
+                />
+              </div>
+
+              {/* Stats Card Overlay */}
+              <div className="absolute bottom-10 -left-6 z-20 bg-white p-6 rounded-2xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.1)] border border-earth-100 flex items-center gap-5">
+                <div className="w-14 h-14 bg-brand-50 rounded-xl flex items-center justify-center">
+                  <Award className="text-brand-600 w-7 h-7" />
+                </div>
+                <div>
+                  <p className="text-3xl font-display font-bold text-earth-900 leading-none">15<span className="text-brand-600">+</span></p>
+                  <p className="text-[10px] font-bold text-earth-500 uppercase tracking-wider mt-1.5">Years Experience</p>
+                </div>
+              </div>
+              
+              {/* Abstract decorative element behind */}
+              <div className="absolute top-0 right-0 w-32 h-32 bg-brand-200/50 rounded-full blur-2xl -z-10 translate-x-1/2 -translate-y-1/2"></div>
             </div>
           </div>
         </div>

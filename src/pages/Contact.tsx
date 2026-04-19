@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Phone, Mail, MapPin, Send, MessageSquare } from 'lucide-react';
+import { PageBanner } from '../components/PageBanner';
 
 export function Contact() {
   const [formState, setFormState] = useState({ name: '', email: '', phone: '', company: '', message: '' });
@@ -14,16 +15,15 @@ export function Contact() {
   };
 
   return (
-    <div className="pb-24 pt-12">
-      <div className="container-custom px-6">
+    <div className="pb-24">
+      <PageBanner 
+        title="Contact Us" 
+        breadcrumb="Contact Us" 
+        bgImage="/images/Page%20Banner.png" 
+      />
+      <div className="container-custom px-6 pt-12">
         <div className="grid lg:grid-cols-2 gap-20 items-start">
           <div className="space-y-12">
-            <div className="space-y-4">
-              <span className="tag-organic">Connect With Us</span>
-              <h1 className="text-5xl font-bold text-brand-600 leading-tight">Let's Grow Your Organic Future Together.</h1>
-              <p className="text-lg text-earth-500 font-medium max-w-lg leading-relaxed">Whether you're a distributor, farm owner, or retail partner, we're here to provide the best organic solutions for your needs.</p>
-            </div>
-
             <div className="space-y-8">
               <div className="flex items-center gap-6 group">
                 <div className="w-14 h-14 bg-white rounded-xl shadow-sm border border-earth-100 flex items-center justify-center text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition-all">

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { galleryImages } from '../data';
 import { X, Search } from 'lucide-react';
+import { PageBanner } from '../components/PageBanner';
 
 export function Gallery() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
@@ -11,12 +12,13 @@ export function Gallery() {
 
   return (
     <div className="pb-24">
+      <PageBanner 
+        title="Visual Insights" 
+        breadcrumb="Gallery" 
+        bgImage="/images/Page%20Banner.png" 
+      />
       <div className="container-custom px-6 space-y-16">
-        <div className="text-center max-w-2xl mx-auto space-y-4 pt-12">
-          <span className="tag-organic">Our Operations</span>
-          <h1 className="text-5xl font-bold text-brand-600">Visual Insights</h1>
-          <p className="text-lg text-earth-500 font-medium">A showcase of our world-class manufacturing facility and sustainable farming practices.</p>
-        </div>
+
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           <AnimatePresence mode='popLayout'>
@@ -34,7 +36,7 @@ export function Gallery() {
                   <img
                     src={image.url}
                     alt={image.title}
-                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-transform duration-700 group-hover:scale-105"
+                    className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"
                   />
                   <div className="absolute inset-0 bg-brand-900/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center backdrop-blur-[2px]">

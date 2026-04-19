@@ -9,25 +9,25 @@ const slides = [
     tag: "Organic Solutions",
     title: "Pure Organic Farming Solutions",
     description: "Nourishing the earth with 100% natural and sustainable farming methods for a greener future.",
-    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=1600",
+    image: "/images/Organic%20Solutions.png",
   },
   {
     tag: "Natural Fertilizers",
     title: "Premium Natural Cow Dung Products",
     description: "High-grade organic fertilizers sourced from heritage Indian cattle to revitalize your soil.",
-    image: "https://images.unsplash.com/photo-1592919016327-51968d9d5ca4?auto=format&fit=crop&q=80&w=1600",
+    image: "/images/Natural%20Fertilizers.png",
   },
   {
     tag: "Premium Produce",
     title: "Fresh Quality Fruits And Vegetables",
     description: "Farm-fresh, nutrient-rich produce handpicked and sorted for the finest global kitchens.",
-    image: "https://images.unsplash.com/photo-1610348725531-843dff563e2c?auto=format&fit=crop&q=80&w=1600",
+    image: "/images/Premium%20Produce.png",
   },
   {
     tag: "Global Logistics",
     title: "Trusted Agricultural Export Partner",
     description: "Seamless international supply chain delivering excellence from Indian farms to the world.",
-    image: "https://images.unsplash.com/photo-1586528116311-ad86162106ff?auto=format&fit=crop&q=80&w=1600",
+    image: "/images/Global%20Logistics.png",
   }
 ];
 
@@ -202,7 +202,7 @@ export function Home() {
                       <img
                         src={product.image}
                         alt={product.name}
-                        className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
+                        className="w-full h-full object-cover"
                         referrerPolicy="no-referrer"
                       />
                     </div>
@@ -226,9 +226,9 @@ export function Home() {
             <div className="relative">
               <div className="w-full h-[400px] bg-brand-400 rounded-[24px] overflow-hidden shadow-[20px_20px_0_theme(colors.brand.100)]">
                 <img 
-                  src="https://images.unsplash.com/photo-1523348830708-15d4a09cfac2?auto=format&fit=crop&q=80&w=800" 
+                  src="/images/Decades%20of%20Excellence.png" 
                   alt="Farmer" 
-                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" 
+                  className="w-full h-full object-cover transition-transform duration-700 hover:scale-105" 
                   referrerPolicy="no-referrer" 
                 />
               </div>

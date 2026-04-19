@@ -69,7 +69,7 @@ export const products: Product[] = [
     name: "Suran (Elephant Foot Yam)",
     shortDescription: "Nutritious and large Elephant Foot Yam for staple meals.",
     fullDescription: "Organic Elephant Foot Yam harvested for its earthy flavor and versatility. Suran is a great source of complex carbohydrates and minerals, commonly used in stews and curries across the globe.",
-    image: "https://images.unsplash.com/photo-1615484477778-ca3b77940c25?auto=format&fit=crop&q=80&w=800",
+    image: "/images/Suran.png",
     category: "Fresh Farm Produce",
     features: ["Energy Rich", "Long Shelf Life", "Starchy Texture"],
     specifications: { "Weight": "0.5 - 2kg per piece", "Condition": "Fresh/Uncut" }
@@ -79,7 +79,7 @@ export const products: Product[] = [
     name: "Vellary (Yellow Cucumber)",
     shortDescription: "Refreshing yellow cucumber, perfect for cooling dishes.",
     fullDescription: "A unique organic yellow cucumber known for its cooling properties and mild flavor. Highly valued in tropical regions, it's perfect for salads, curries, and traditional side dishes.",
-    image: "https://images.unsplash.com/photo-1596333526630-9c299a6d2171?auto=format&fit=crop&q=80&w=800",
+    image: "/images/vellary.png",
     category: "Fresh Farm Produce",
     features: ["Cooling Property", "High Water Content", "Organic"],
     specifications: { "Shape": "Oval/Oblong", "Color": "Bright Yellow" }
@@ -89,7 +89,7 @@ export const products: Product[] = [
     name: "Drumstick (Moringa)",
     shortDescription: "Ultra-nutritious moringa pods packed with minerals.",
     fullDescription: "Export-grade Drumsticks (Moringa) known for their immense health benefits. High in vitamins, iron, and calcium, these pods are an essential ingredient for nutritious ethnic soups and stews.",
-    image: "https://images.unsplash.com/photo-1582294101235-ef059b8676d5?auto=format&fit=crop&q=80&w=800",
+    image: "/images/drumstick.png",
     category: "Fresh Farm Produce",
     features: ["Superfood", "Mineral Rich", "Authentic Flavor"],
     specifications: { "Length": "30-50 cm", "Packaging": "Vented Boxes" }
@@ -99,7 +99,7 @@ export const products: Product[] = [
     name: "Tindly (Ivy Gourd)",
     shortDescription: "Crispy green ivy gourds harvested with care.",
     fullDescription: "Small, oval, green ivy gourds that are crunchy and delightful when cooked. Our Tindly is harvested young to ensure there are no hard seeds, offering the best taste and texture.",
-    image: "https://images.unsplash.com/photo-1596333526630-9c299a6d2171?auto=format&fit=crop&q=110&w=800",
+    image: "/images/tindly.png",
     category: "Fresh Farm Produce",
     features: ["Crunchy", "Young Harvest", "Pesticide Checked"],
     specifications: { "Variety": "Coccinia", "Shelf Life": "5-7 Days" }
@@ -109,7 +109,7 @@ export const products: Product[] = [
     name: "Papdi (Flat Beans)",
     shortDescription: "Fresh and tender flat beans for traditional recipes.",
     fullDescription: "Nutritious flat beans, also known as Papdi, grown in optimal soil conditions. They are a good source of fiber and protein, often used in festive dishes and daily organic cooking.",
-    image: "https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?auto=format&fit=crop&q=120&w=800",
+    image: "/images/papdi.png",
     category: "Fresh Farm Produce",
     features: ["Nutrient Dense", "Fresh Selection", "Fiber Rich"],
     specifications: { "Type": "Broad/Flat", "Packing": "LDPE Bags" }
@@ -119,7 +119,7 @@ export const products: Product[] = [
     name: "Fresh Green Peas",
     shortDescription: "Sweet and tender green peas in pods.",
     fullDescription: "Bright green, sweet garden peas harvested and packed quickly to retain their natural sweetness. These peas are full of antioxidants and essential vitamins.",
-    image: "https://images.unsplash.com/photo-1587996833651-01a23466d1f5?auto=format&fit=crop&q=80&w=800",
+    image: "/images/green-peas.png",
     category: "Fresh Farm Produce",
     features: ["Sweet Taste", "Antioxidant Rich", "Firm Pods"],
     specifications: { "Pod Count": "7-9 Peas/Pod", "Color": "Vibrant Green" }
@@ -129,7 +129,7 @@ export const products: Product[] = [
     name: "Bitter Gourd",
     shortDescription: "Health-focused bitter gourd with distinct ridges.",
     fullDescription: "High-quality bitter gourd known for its medicinal properties, especially in managing blood sugar. Our variety is dark green with sharp ridges, indicating its organic purity and potency.",
-    image: "https://images.unsplash.com/photo-1628151015968-3a4429e9ef04?auto=format&fit=crop&q=130&w=800",
+    image: "/images/bitter-gourd.png",
     category: "Fresh Farm Produce",
     features: ["Medicinal Value", "Blood Purifier", "Organic Grown"],
     specifications: { "Surface": "Ridged/Bumpy", "Length": "15-25 cm" }
@@ -139,7 +139,7 @@ export const products: Product[] = [
     name: "Amla (Gooseberry)",
     shortDescription: "Potent Indian gooseberry, the king of Vitamin C.",
     fullDescription: "Fresh, green Amla fruits known for their immense Ayurvedic benefits. They are sour, astringent, and incredibly rich in Vitamin C and antioxidants, supporting immunity and hair health.",
-    image: "https://images.unsplash.com/photo-1622329381673-909796062f68?auto=format&fit=crop&q=80&w=800",
+    image: "/images/amla.png",
     category: "Fresh Farm Produce",
     features: ["Immunity Booster", "Vitamin C Overload", "Ayurvedic"],
     specifications: { "Variety": "NA-7 / Banarasi", "Condition": "Hard/Juicy" }
@@ -149,7 +149,7 @@ export const products: Product[] = [
     name: "French Beans",
     shortDescription: "Slender and snappy green French beans.",
     fullDescription: "Premium slender French beans that are crisp and flavorful. These are harvested and sorted meticulously to ensure uniform size, making them ideal for gourmet cooking and international exports.",
-    image: "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&q=80&w=800",
+    image: "/images/french-beans.png",
     category: "Fresh Farm Produce",
     features: ["Low Calorie", "Crisp Texture", "Uniform Size"],
     specifications: { "Type": "Pole/Bush", "Diameter": "6-9 mm" }
@@ -159,7 +159,7 @@ export const products: Product[] = [
     name: "Banana-G9 Solapur",
     shortDescription: "Premium G9 variety bananas from the fertile Solapur region.",
     fullDescription: "Large, nutrient-rich Grand Naine (G9) bananas with a wonderful aroma and sweet taste. These are carefully processed and ripening-controlled for export to maintain perfect texture and color.",
-    image: "https://images.unsplash.com/photo-1571771894821-ad99026.1347?auto=format&fit=crop&q=80&w=800",
+    image: "/images/banana-g9.png",
     category: "Fresh Farm Produce",
     features: ["Energy Booster", "Potassium Rich", "Uniform Ripening"],
     specifications: { "Variety": "Grand Naine", "Finger Length": "18-20 cm" }
@@ -169,7 +169,7 @@ export const products: Product[] = [
     name: "Bottle Gourd",
     shortDescription: "Light and hydrating organic bottle gourd.",
     fullDescription: "Long, smooth-skinned bottle gourds that are incredibly hydrating and easy to digest. Grown without synthetic pesticides, these are perfect for juices and health-conscious meals.",
-    image: "https://images.unsplash.com/photo-1625244743845-743ac246b7d1?auto=format&fit=crop&q=80&w=800",
+    image: "/images/bottle-gourd.png",
     category: "Fresh Farm Produce",
     features: ["Low Fat", "Hydrating", "Versatile"],
     specifications: { "Length": "30-60 cm", "Skin": "Light Green/Smooth" }
@@ -179,7 +179,7 @@ export const products: Product[] = [
     name: "Snake Gourd",
     shortDescription: "Unique and fresh snake gourd with cooling effects.",
     fullDescription: "Authentic organic snake gourd harvested for its tender flesh and high water content. It is a staple in many cuisines and is prized for its cooling properties and dietary benefits.",
-    image: "https://images.unsplash.com/photo-1596333526630-9c299a6d2171?auto=format&fit=crop&q=140&w=800",
+    image: "/images/snake-gourd.png",
     category: "Fresh Farm Produce",
     features: ["Water Rich", "Digestive Aid", "Fiber Packed"],
     specifications: { "Length": "Up to 1.5m", "Stripe Pattern": "Visible" }
@@ -189,7 +189,7 @@ export const products: Product[] = [
     name: "Badami Mangoes",
     shortDescription: "The 'Alphonso' of Karnataka - sweet, pulpy, and divine.",
     fullDescription: "Badami mangoes are known for their golden-yellow skin and incredibly sweet, fiberless pulp. Harvested during the height of the mango season, these are some of the most sought-after fruits in the export market.",
-    image: "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&q=80&w=800",
+    image: "/images/badami-mangoes.png",
     category: "Fresh Farm Produce",
     features: ["Aromatic", "Fiberless Pulp", "Exquisite Sweetness"],
     specifications: { "Variety": "Badami", "Weight": "250-400g per fruit" }
@@ -199,7 +199,7 @@ export const products: Product[] = [
     name: "Pointed Gourd (Parwal)",
     shortDescription: "Nutritious pointed gourd for authentic regional delicacies.",
     fullDescription: "Parwal or Pointed Gourd is a highly nutritious vegetable known for its cooling nature. It is rich in vitamins and minerals, helping in blood purification and digestive health.",
-    image: "https://images.unsplash.com/photo-1596333526630-9c299a6d2171?auto=format&fit=crop&q=150&w=800",
+    image: "/images/parwal.png",
     category: "Fresh Farm Produce",
     features: ["Vitamins Rich", "Blood Purifier", "Organic Control"],
     specifications: { "Length": "5-10 cm", "Texture": "Firm/Seedy" }
