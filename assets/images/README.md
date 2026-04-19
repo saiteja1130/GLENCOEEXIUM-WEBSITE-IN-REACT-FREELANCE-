@@ -1,0 +1,1 @@
+This folder is intended to store the product images. In the current preview, we are using high-quality Unsplash URLs to ensure the application looks production-ready immediately. You can replace the URLs in src/data.ts with local paths (e.g., /assets/images/cow-dung-cake.jpg) once you have uploaded your own generated images.

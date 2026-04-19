@@ -1,0 +1,246 @@
+import { useState, useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { Menu, X, Phone, MessageCircle, ArrowRight } from 'lucide-react';
+import { motion, AnimatePresence } from 'motion/react';
+
+const navLinks = [
+  { name: 'Home', path: '/' },
+  { name: 'About Us', path: '/about' },
+  { name: 'Products', path: '/products' },
+  { name: 'Gallery', path: '/gallery' },
+  { name: 'Contact', path: '/contact' },
+];
+
+export function Navbar() {
+  const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const location = useLocation();
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 50);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    setIsOpen(false);
+  }, [location]);
+
+  return (
+    <nav className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? 'glass py-3' : 'bg-white py-4 border-b border-earth-100'}`}>
+      <div className="container-custom flex items-center justify-between px-6">
+        <Link to="/" className="flex items-center gap-3">
+          <div className="w-8 h-8 bg-brand-600 rounded-lg flex items-center justify-center text-white text-lg">
+            🌱
+          </div>
+          <span className="text-xl font-bold text-brand-600 tracking-wider uppercase">
+            Glencoeexium
+          </span>
+        </Link>
+
+        {/* Desktop Nav */}
+        <div className="hidden md:flex items-center gap-8">
+          {navLinks.map((link) => (
+            <Link
+              key={link.path}
+              to={link.path}
+              className={`text-sm font-semibold transition-colors hover:text-brand-600 ${location.pathname === link.path ? 'text-brand-600' : 'text-earth-500'}`}
+            >
+              {link.name}
+            </Link>
+          ))}
+          <Link to="/contact" className="btn btn-primary py-2.5 px-6">
+            Request Quote
+          </Link>
+        </div>
+
+        {/* Mobile Toggle */}
+        <button
+          className="md:hidden p-2 text-earth-900"
+          onClick={() => setIsOpen(!isOpen)}
+        >
+          {isOpen ? <X size={28} /> : <Menu size={28} />}
+        </button>
+      </div>
+
+      {/* Mobile Nav */}
+      <AnimatePresence>
+        {isOpen && (
+          <motion.div
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            className="absolute top-full left-0 w-full glass md:hidden border-t border-earth-100"
+          >
+            <div className="flex flex-col p-6 gap-4">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.path}
+                  to={link.path}
+                  className={`text-lg font-medium p-2 rounded-lg transition-colors ${location.pathname === link.path ? 'bg-brand-50 text-brand-600' : 'text-earth-600'}`}
+                >
+                  {link.name}
+                </Link>
+              ))}
+              <Link to="/contact" className="btn btn-primary mt-2">
+                Inquire Now
+              </Link>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </nav>
+  );
+}
+
+export function Footer() {
+  return (
+    <footer className="bg-earth-900 text-earth-300 py-20 px-6 sm:px-12 lg:px-24">
+      <div className="container-custom grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div className="space-y-6">
+          <Link to="/" className="flex items-center gap-2">
+            <div className="w-10 h-10 bg-brand-600 rounded-xl flex items-center justify-center">
+              <span className="text-white font-bold text-xl">G</span>
+            </div>
+            <span className="text-2xl font-display font-bold text-white">Glencoeexium</span>
+          </Link>
+          <p className="text-earth-400 leading-relaxed">
+            Leading exporters of premium organic fertilizers and bovine derivatives. Committed to sustainable agriculture and quality exports worldwide.
+          </p>
+          <div className="flex gap-4">
+            <a href="#" className="w-10 h-10 rounded-full border border-earth-700 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-all">
+              <Phone size={18} />
+            </a>
+            <a href="#" className="w-10 h-10 rounded-full border border-earth-700 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-all">
+              <MessageCircle size={18} />
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 className="text-white font-display font-bold text-lg mb-6">Quick Links</h4>
+          <ul className="space-y-4">
+            {navLinks.map((link) => (
+              <li key={link.path}>
+                <Link to={link.path} className="hover:text-brand-400 transition-colors flex items-center gap-2 group">
+                  <ArrowRight size={14} className="opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all" />
+                  {link.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="text-white font-display font-bold text-lg mb-6">Products</h4>
+          <ul className="space-y-4">
+            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Cow Dung Powder</Link></li>
+            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Vermicompost</Link></li>
+            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Organic Cakes</Link></li>
+            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Liquid Bio-Fertilizer</Link></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="text-white font-display font-bold text-lg mb-6">Contact Us</h4>
+          <ul className="space-y-4 text-earth-400">
+            <li className="flex items-start gap-3">
+              <Phone size={18} className="mt-1 text-brand-500 shrink-0" />
+              <span>+91 98765 43210<br /><span className="text-xs">Mon - Sat: 9am - 6pm</span></span>
+            </li>
+            <li className="flex items-start gap-3">
+              <MessageCircle size={18} className="mt-1 text-brand-500 shrink-0" />
+              <span>info@glencoeexium.com</span>
+            </li>
+            <li className="flex items-start gap-3 text-sm">
+              <span className="w-1.5 h-1.5 rounded-full bg-brand-500 mt-2 shrink-0"></span>
+              <span>123 Organic Park, Rural Exports SEZ, Gujarat, India - 380001</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div className="container-custom mt-20 pt-8 border-t border-earth-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-earth-500">
+        <p>© 2026 Glencoeexium. All rights reserved.</p>
+        <div className="flex gap-6">
+          <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
+          <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+export function StickyContactBar() {
+  return (
+    <div className="fixed bottom-0 left-0 w-full h-10 bg-brand-600 text-white flex items-center justify-center text-[11px] font-bold tracking-wider z-[100] gap-4 md:gap-8 px-4 overflow-hidden whitespace-nowrap">
+      <div className="flex items-center gap-1.5 shrink-0">
+        <span>📍 Global Export Office: Gujarat, India</span>
+      </div>
+      <span className="opacity-30">|</span>
+      <div className="flex items-center gap-1.5 shrink-0">
+        <span>📞 Call Us: +91 98765 43210</span>
+      </div>
+      <span className="opacity-30">|</span>
+      <div className="flex items-center gap-1.5 shrink-0">
+        <span>✉️ export@glencoeexium.com</span>
+      </div>
+      <span className="tag-organic bg-[#A7C957] text-[#1B2A1D] px-2 py-0.5 rounded ml-2 scale-90">OPEN FOR EXPORT</span>
+    </div>
+  );
+}
+
+export function FloatingActions() {
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsVisible(window.scrollY > 300);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  return (
+    <>
+      <div className="fixed bottom-14 right-8 z-[90] flex flex-col gap-3">
+        <AnimatePresence>
+          {isVisible && (
+            <motion.button
+              initial={{ opacity: 0, scale: 0.5 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.5 }}
+              onClick={scrollToTop}
+              className="w-12 h-12 bg-white text-earth-900 rounded-full flex items-center justify-center shadow-lg border border-earth-100"
+              title="Back to Top"
+            >
+              <ArrowRight size={20} className="-rotate-90" />
+            </motion.button>
+          )}
+        </AnimatePresence>
+        <a
+          href="tel:+919876543210"
+          className="w-12 h-12 bg-brand-600 text-white rounded-full flex items-center justify-center shadow-lg"
+          title="Call Us"
+        >
+          <Phone size={20} />
+        </a>
+        <a
+          href="https://wa.me/919876543210"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-12 h-12 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg"
+          title="WhatsApp Us"
+        >
+          <MessageCircle size={24} />
+        </a>
+      </div>
+    </>
+  );
+}
