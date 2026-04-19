@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Phone, Mail, MapPin, Send, MessageSquare } from 'lucide-react';
 import { PageBanner } from '../components/PageBanner';
+import { FadeIn } from '../components/FadeIn';
 
 export function Contact() {
   const [formState, setFormState] = useState({ name: '', email: '', phone: '', company: '', message: '' });
@@ -23,7 +24,7 @@ export function Contact() {
       />
       <div className="container-custom px-6 pt-12">
         <div className="grid lg:grid-cols-2 gap-20 items-start">
-          <div className="space-y-12">
+          <FadeIn className="space-y-12">
             <div className="space-y-8">
               <div className="flex items-center gap-6 group">
                 <div className="w-14 h-14 bg-white rounded-xl shadow-sm border border-earth-100 flex items-center justify-center text-brand-600 group-hover:bg-brand-600 group-hover:text-white transition-all">
@@ -61,12 +62,11 @@ export function Contact() {
                </h4>
                <p className="text-sm text-earth-500 font-medium leading-relaxed">We ship to USA, Europe, Southeast Asia, and Middle East. Custom packaging and labeling available for bulk orders.</p>
             </div>
-          </div>
+          </FadeIn>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="bg-white p-10 md:p-12 rounded-[24px] shadow-sleek border border-earth-100/60"
+          <FadeIn 
+            delay={0.2} 
+            className="bg-white p-6 md:p-12 rounded-[24px] shadow-sleek border border-earth-100/60"
           >
             <h3 className="text-2xl font-bold text-brand-600 mb-8 uppercase tracking-tight">Quick Inquiry Form</h3>
             <form onSubmit={handleSubmit} className="space-y-6">
@@ -136,7 +136,7 @@ export function Contact() {
                 <Send size={18} className={`ml-2 transition-all ${isSent ? 'scale-0 opacity-0' : 'group-hover:translate-x-0.5 group-hover:-translate-y-0.5'}`} />
               </button>
             </form>
-          </motion.div>
+          </FadeIn>
         </div>
       </div>
     </div>

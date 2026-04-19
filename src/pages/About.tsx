@@ -1,5 +1,6 @@
 import { Shield, Leaf, Globe, Award, Target, Users } from 'lucide-react';
 import { PageBanner } from '../components/PageBanner';
+import { FadeIn } from '../components/FadeIn';
 
 export function About() {
   return (
@@ -14,7 +15,7 @@ export function About() {
         <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-brand-100/40 rounded-full blur-[100px] translate-x-1/3 -translate-y-1/2 pointer-events-none"></div>
         <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-yellow-100/30 rounded-full blur-[80px] -translate-x-1/2 translate-y-1/2 pointer-events-none"></div>
 
-        <div className="container-custom px-6 relative z-10">
+        <FadeIn className="container-custom px-6 relative z-10">
           <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
             
             {/* Left Content */}
@@ -78,39 +79,43 @@ export function About() {
               <div className="absolute top-0 right-0 w-32 h-32 bg-brand-200/50 rounded-full blur-2xl -z-10 translate-x-1/2 -translate-y-1/2"></div>
             </div>
           </div>
-        </div>
+        </FadeIn>
       </section>
 
       {/* Vision & Mission */}
       <section className="bg-earth-100 py-24 mb-24">
         <div className="container-custom px-6 grid md:grid-cols-2 gap-12">
-          <div className="bg-white p-12 rounded-[16px] border border-earth-100 space-y-6">
-            <div className="w-12 h-12 bg-earth-50 text-brand-600 rounded-lg flex items-center justify-center font-bold text-2xl">
-              🎯
+          <FadeIn>
+            <div className="bg-white p-12 rounded-[16px] border border-earth-100 space-y-6 h-full">
+              <div className="w-12 h-12 bg-earth-50 text-brand-600 rounded-lg flex items-center justify-center font-bold text-2xl">
+                🎯
+              </div>
+              <h3 className="text-2xl font-bold text-brand-600 uppercase tracking-tight">Our Mission</h3>
+              <p className="text-earth-500 leading-relaxed font-medium">
+                "To revolutionize agriculture by providing the highest quality organic fertilizers, ensuring soil health for future generations while empowering local livestock farmers across the nation."
+              </p>
             </div>
-            <h3 className="text-2xl font-bold text-brand-600 uppercase tracking-tight">Our Mission</h3>
-            <p className="text-earth-500 leading-relaxed font-medium">
-              "To revolutionize agriculture by providing the highest quality organic fertilizers, ensuring soil health for future generations while empowering local livestock farmers across the nation."
-            </p>
-          </div>
-          <div className="bg-brand-600 p-12 rounded-[16px] shadow-xl space-y-6 text-white">
-            <div className="w-12 h-12 bg-white/10 text-white rounded-lg flex items-center justify-center font-bold text-2xl">
-              🌍
+          </FadeIn>
+          <FadeIn delay={0.2}>
+            <div className="bg-brand-600 p-12 rounded-[16px] shadow-xl space-y-6 text-white h-full">
+              <div className="w-12 h-12 bg-white/10 text-white rounded-lg flex items-center justify-center font-bold text-2xl">
+                🌍
+              </div>
+              <h3 className="text-2xl font-bold uppercase tracking-tight">Our Vision</h3>
+              <p className="text-brand-100 leading-relaxed font-medium">
+                "To be the global leader in bovine-derived organic exports, setting international benchmarks for quality, sustainability, and ethical trade in the agri-resource sector."
+              </p>
             </div>
-            <h3 className="text-2xl font-bold uppercase tracking-tight">Our Vision</h3>
-            <p className="text-brand-100 leading-relaxed font-medium">
-              "To be the global leader in bovine-derived organic exports, setting international benchmarks for quality, sustainability, and ethical trade in the agri-resource sector."
-            </p>
-          </div>
+          </FadeIn>
         </div>
       </section>
 
       {/* Core Values */}
       <section className="container-custom px-6 mb-24">
-        <div className="text-center mb-16 space-y-4">
+        <FadeIn className="text-center mb-16 space-y-4">
           <h2 className="text-sm font-bold text-brand-600 uppercase tracking-widest">Principles We Live By</h2>
           <h3 className="text-4xl font-display font-bold text-earth-900">Our Core Values</h3>
-        </div>
+        </FadeIn>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {[
             { icon: Shield, title: "Uncompromising Quality", desc: "Every batch undergoes rigorous testing to meet international standards before dispatch." },
@@ -120,11 +125,13 @@ export function About() {
             { icon: Globe, title: "Sustainability", desc: "Advocating for long-term soil health and chemical-free agricultural ecosystems." },
             { icon: Shield, title: "Transparency", desc: "Open and ethical business practices with all our global distribution partners." }
           ].map((v, i) => (
-            <div key={i} className="space-y-4">
-              <div className="w-12 h-12 text-brand-600"><v.icon size={44} strokeWidth={1.5} /></div>
-              <h4 className="text-xl font-display font-bold text-earth-900">{v.title}</h4>
-              <p className="text-earth-500 leading-relaxed">{v.desc}</p>
-            </div>
+            <FadeIn key={i} delay={i * 0.1}>
+              <div className="space-y-4">
+                <div className="w-12 h-12 text-brand-600"><v.icon size={44} strokeWidth={1.5} /></div>
+                <h4 className="text-xl font-display font-bold text-earth-900">{v.title}</h4>
+                <p className="text-earth-500 leading-relaxed">{v.desc}</p>
+              </div>
+            </FadeIn>
           ))}
         </div>
       </section>

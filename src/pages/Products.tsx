@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
-import { motion } from 'motion/react';
 import { products } from '../data';
 import { ArrowRight, BadgeCheck } from 'lucide-react';
 import { PageBanner } from '../components/PageBanner';
+import { FadeIn } from '../components/FadeIn';
 
 export function Products() {
   return (
@@ -16,12 +16,10 @@ export function Products() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
           {products.map((product, i) => (
-            <motion.div
+            <FadeIn
               key={product.id}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: i * 0.1 }}
-              className="group"
+              delay={i * 0.1}
+              className="group h-full"
             >
               <Link to={`/products/${product.id}`} className="block h-full bg-white rounded-[16px] p-5 shadow-sm hover:shadow-sleek transition-all duration-300 border border-earth-100/60 hover:border-brand-300">
                 <div className="aspect-[16/9] rounded-xl overflow-hidden mb-8 relative bg-earth-100/50">
@@ -53,7 +51,7 @@ export function Products() {
                   </div>
                 </div>
               </Link>
-            </motion.div>
+            </FadeIn>
           ))}
         </div>
       </div>

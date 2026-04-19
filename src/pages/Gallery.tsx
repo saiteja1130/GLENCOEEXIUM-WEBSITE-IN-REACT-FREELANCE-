@@ -26,8 +26,10 @@ export function Gallery() {
               <motion.div
                 layout
                 key={image.id}
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
+                initial={{ opacity: 0, scale: 0.95, y: 30 }}
+                whileInView={{ opacity: 1, scale: 1, y: 0 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.8 }}
                 exit={{ opacity: 0, scale: 0.95 }}
                 className="group relative cursor-pointer"
                 onClick={() => setSelectedImage(image.url)}

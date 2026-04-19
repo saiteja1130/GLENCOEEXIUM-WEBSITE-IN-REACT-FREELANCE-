@@ -175,19 +175,19 @@ export function Footer() {
 
 export function StickyContactBar() {
   return (
-    <div className="fixed bottom-0 left-0 w-full h-10 bg-brand-600 text-white flex items-center justify-center text-[11px] font-bold tracking-wider z-[100] gap-4 md:gap-8 px-4 overflow-hidden whitespace-nowrap">
-      <div className="flex items-center gap-1.5 shrink-0">
+    <div className="fixed bottom-0 left-0 w-full h-10 bg-brand-600 text-white flex items-center justify-center text-[10px] sm:text-[11px] font-bold tracking-wider z-[100] gap-3 sm:gap-4 md:gap-8 px-4 overflow-hidden whitespace-nowrap">
+      <div className="hidden lg:flex items-center gap-1.5 shrink-0">
         <span>📍 Global Export Office: Gujarat, India</span>
       </div>
-      <span className="opacity-30">|</span>
+      <span className="hidden lg:block opacity-30">|</span>
       <div className="flex items-center gap-1.5 shrink-0">
-        <span>📞 Call Us: +91 98765 43210</span>
+        <span>📞 <span className="hidden sm:inline">Call Us: </span>+91 98765 43210</span>
       </div>
       <span className="opacity-30">|</span>
       <div className="flex items-center gap-1.5 shrink-0">
         <span>✉️ export@glencoeexium.com</span>
       </div>
-      <span className="tag-organic bg-[#A7C957] text-[#1B2A1D] px-2 py-0.5 rounded ml-2 scale-90">OPEN FOR EXPORT</span>
+      <span className="hidden md:inline-block tag-organic bg-[#A7C957] text-[#1B2A1D] px-2 py-0.5 rounded ml-2 scale-90">OPEN FOR EXPORT</span>
     </div>
   );
 }

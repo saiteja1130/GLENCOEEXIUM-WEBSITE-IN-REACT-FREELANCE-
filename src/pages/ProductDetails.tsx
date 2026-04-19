@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { products } from '../data';
 import { ChevronRight, ShieldCheck, Box, Leaf, ArrowLeft, Send } from 'lucide-react';
 import { PageBanner } from '../components/PageBanner';
+import { FadeIn } from '../components/FadeIn';
 
 export function ProductDetails() {
   const { id } = useParams<{ id: string }>();
@@ -33,11 +34,7 @@ export function ProductDetails() {
         </Link>
         
         <div className="grid lg:grid-cols-2 gap-16">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            className="space-y-8"
-          >
+          <FadeIn className="space-y-8">
             <div className="aspect-square rounded-[3rem] overflow-hidden shadow-2xl bg-white border border-earth-100">
               <img
                 src={product.image}
@@ -67,13 +64,9 @@ export function ProductDetails() {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </FadeIn>
 
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            animate={{ opacity: 1, x: 0 }}
-            className="space-y-10"
-          >
+          <FadeIn delay={0.2} className="space-y-10">
             <div className="space-y-4">
               <span className="inline-block px-4 py-1.5 rounded-full bg-brand-50 text-brand-600 text-sm font-bold tracking-wide uppercase">
                 {product.category}
@@ -133,7 +126,7 @@ export function ProductDetails() {
                 WhatsApp Inquiry
               </a>
             </div>
-          </motion.div>
+          </FadeIn>
         </div>
       </div>
 
@@ -147,21 +140,23 @@ export function ProductDetails() {
             </Link>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {products.filter(p => p.id !== id).slice(0, 3).map((p) => (
-              <Link key={p.id} to={`/products/${p.id}`} className="group bg-white rounded-[2rem] p-4 shadow-sm hover:shadow-xl transition-all duration-500">
-                <div className="aspect-video rounded-[1.5rem] overflow-hidden mb-6">
-                  <img
-                    src={p.image}
-                    alt={p.name}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                    referrerPolicy="no-referrer"
-                  />
-                </div>
-                <div className="px-2 pb-2">
-                  <h4 className="text-xl font-display font-bold text-earth-900 group-hover:text-brand-600 transition-colors uppercase tracking-tight">{p.name}</h4>
-                  <p className="text-sm text-earth-500 mt-2 line-clamp-2">{p.shortDescription}</p>
-                </div>
-              </Link>
+            {products.filter(p => p.id !== id).slice(0, 3).map((p, i) => (
+              <FadeIn key={p.id} delay={i * 0.1}>
+                <Link to={`/products/${p.id}`} className="group block bg-white rounded-[2rem] p-4 shadow-sm hover:shadow-xl transition-all duration-500 h-full">
+                  <div className="aspect-video rounded-[1.5rem] overflow-hidden mb-6">
+                    <img
+                      src={p.image}
+                      alt={p.name}
+                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                      referrerPolicy="no-referrer"
+                    />
+                  </div>
+                  <div className="px-2 pb-2">
+                    <h4 className="text-xl font-display font-bold text-earth-900 group-hover:text-brand-600 transition-colors uppercase tracking-tight">{p.name}</h4>
+                    <p className="text-sm text-earth-500 mt-2 line-clamp-2">{p.shortDescription}</p>
+                  </div>
+                </Link>
+              </FadeIn>
             ))}
           </div>
         </div>

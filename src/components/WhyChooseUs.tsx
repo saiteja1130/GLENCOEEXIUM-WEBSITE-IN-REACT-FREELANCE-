@@ -2,16 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { Leaf, ShieldCheck, Globe, Truck } from 'lucide-react';
 
-const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode, delay?: number }) => (
-  <motion.div
-    initial={{ opacity: 0, y: 30 }}
-    whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true }}
-    transition={{ duration: 0.8, delay }}
-  >
-    {children}
-  </motion.div>
-);
+import { FadeIn } from './FadeIn';
 
 export function WhyChooseUs() {
   return (
@@ -26,7 +17,7 @@ export function WhyChooseUs() {
         <div className="grid lg:grid-cols-12 gap-16 items-center">
           
           {/* Left Text Content */}
-          <div className="lg:col-span-5 space-y-8">
+          <FadeIn className="lg:col-span-5 space-y-8">
             <div>
               <span className="tag-organic mb-4 inline-block">Why Choose Us</span>
               <h3 className="text-4xl md:text-5xl font-display font-bold text-earth-900 leading-[1.1]">
@@ -47,7 +38,7 @@ export function WhyChooseUs() {
                 <span className="text-sm font-medium text-earth-500 uppercase tracking-wider">Organic</span>
               </div>
             </div>
-          </div>
+          </FadeIn>
 
           {/* Right Cards Grid */}
           <div className="lg:col-span-7 grid sm:grid-cols-2 gap-6 relative">
