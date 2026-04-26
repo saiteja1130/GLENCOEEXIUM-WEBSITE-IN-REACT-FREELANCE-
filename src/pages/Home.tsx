@@ -285,7 +285,7 @@ export function Home() {
 
                     <p className="text-earth-300 text-lg leading-relaxed font-medium">
                       At{" "}
-                      <span className="text-white font-bold">Glencoee xim</span>
+                      <span className="text-white font-bold">GLENCOE EXIM</span>
                       , our catalog is just the beginning. We bridge the gap
                       between Indian fertile lands and your global requirements,
                       fulfilling 100% of your variety needs.
@@ -371,33 +371,27 @@ export function Home() {
             <div className="space-y-6">
               <span className="tag-organic">Who We Are</span>
               <h3 className="text-4xl font-bold text-brand-600 leading-tight">
-                Decades of Excellence in Organic Fertilization.
+                India's Trusted Exporter of Premium Agricultural Products
               </h3>
-              <p className="text-lg text-earth-500 leading-relaxed">
-                <span className="font-bold text-earth-900">Glencoee xim</span>{" "}
-                specializes in producing and exporting high-quality, 100%
-                organic products sourced directly from rural farms in India. We
-                combine traditional wisdom with rigorous global standards to
-                deliver nature's best solutions to the world.
-              </p>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4 pb-6 border-y border-earth-100">
-                <div className="space-y-1">
-                  <h5 className="text-sm font-bold text-earth-900 uppercase tracking-tighter">
-                    Nampally Vishnu Varma
-                  </h5>
-                  <p className="text-[10px] font-bold text-brand-500 uppercase tracking-widest">
-                    B.COM • DIRECTOR
-                  </p>
-                </div>
-                <div className="space-y-1">
-                  <h5 className="text-sm font-bold text-earth-900 uppercase tracking-tighter">
-                    CHILLA SRAVAN KUMAR YADAV
-                  </h5>
-                  <p className="text-[10px] font-bold text-brand-500 uppercase tracking-widest">
-                    BBA • DIRECTOR
-                  </p>
-                </div>
+              <div className="space-y-4 text-lg text-earth-500 leading-relaxed">
+                <p>
+                  We specialize in producing and exporting high-quality, 100%
+                  organic products sourced directly from rural farms in India
+                  under <span className="font-bold text-earth-900">GLENCOE EXIM</span>. 
+                  Our products are naturally processed, chemical-free, and widely used for 
+                  agriculture, culinary excellence, and sustainable living across global markets.
+                </p>
+                <p>
+                  The company is led by <span className="font-bold text-earth-900">Nampally Vishnu Varma</span> 
+                  (DEGREE BCOM) and <span className="font-bold text-earth-900">Chilla Sravan Kumar Yadav</span> (BBA), 
+                  Directors, who together ensure strong leadership and operational excellence.
+                </p>
+                {/* <p>
+                  With a strong commitment to quality and sustainability, we follow traditional 
+                  sun-drying and hygienic processing methods to preserve the natural properties 
+                  of our products. Each batch is carefully inspected to maintain purity, 
+                  consistency, and meet exact export-grade standards while meeting global requirements.
+                </p> */}
               </div>
 
               <ul className="grid grid-cols-2 gap-4 pt-2">

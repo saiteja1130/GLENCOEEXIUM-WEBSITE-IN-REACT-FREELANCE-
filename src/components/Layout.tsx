@@ -1,13 +1,13 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, MessageCircle, ArrowRight, Star } from 'lucide-react';
+import { Menu, X, Phone, MessageCircle, ArrowRight, Star, Facebook, Instagram, Youtube } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 const navLinks = [
   { name: 'Home', path: '/' },
   { name: 'About Us', path: '/about' },
   { name: 'Products', path: '/products' },
-  { name: 'Gallery', path: '/gallery' },
+  // { name: 'Gallery', path: '/gallery' },
   { name: 'Contact', path: '/contact' },
 ];
 
@@ -46,7 +46,7 @@ export function Navbar() {
               🌱
             </div>
             <span className="text-xl font-bold text-brand-600 tracking-wider uppercase">
-              Glencoee xim
+              GLENCOE EXIM
             </span>
           </Link>
 
@@ -139,7 +139,7 @@ export function Footer() {
             <div className="w-10 h-10 bg-brand-600 rounded-xl flex items-center justify-center">
               <span className="text-white font-bold text-xl">G</span>
             </div>
-            <span className="text-2xl font-display font-bold text-white">Glencoee xim</span>
+            <span className="text-2xl font-display font-bold text-white">GLENCOE EXIM</span>
           </Link>
           <p className="text-earth-400 leading-relaxed">
             Leading exporters of premium organic fertilizers and bovine derivatives. Committed to sustainable agriculture and quality exports worldwide.
@@ -152,11 +152,17 @@ export function Footer() {
              <p className="text-xs text-earth-300 font-medium">Ranked Best Quality India Export Partner 2026</p>
           </div>
           <div className="flex gap-4">
-            <a href="#" className="w-10 h-10 rounded-full border border-earth-700 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-all">
-              <Phone size={18} />
+            <a href="https://www.facebook.com/share/1LV68hgcNo/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-earth-700 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-all" title="Facebook">
+              <Facebook size={18} />
             </a>
-            <a href="#" className="w-10 h-10 rounded-full border border-earth-700 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-all">
-              <MessageCircle size={18} />
+            <a href="https://www.instagram.com/glencoeeximpvt.ltd?utm_source=qr" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-earth-700 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-all" title="Instagram">
+              <Instagram size={18} />
+            </a>
+            <a href="https://youtube.com/@glencoeexim?si=ji72-55R4DvNFjDO" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-earth-700 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-all" title="YouTube">
+              <Youtube size={18} />
+            </a>
+            <a href="tel:+916309171771" className="w-10 h-10 rounded-full border border-earth-700 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-all" title="Call Us">
+              <Phone size={18} />
             </a>
           </div>
         </div>
@@ -178,10 +184,11 @@ export function Footer() {
         <div>
           <h4 className="text-white font-display font-bold text-lg mb-6">Products</h4>
           <ul className="space-y-4">
-            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Cow Dung Powder</Link></li>
-            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Vermicompost</Link></li>
-            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Organic Cakes</Link></li>
-            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Liquid Bio-Fertilizer</Link></li>
+            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Fruits</Link></li>
+            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Vegetables</Link></li>
+            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Spices</Link></li>
+            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Coffee and tea</Link></li>
+            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Marine</Link></li>
           </ul>
         </div>
 
@@ -198,7 +205,7 @@ export function Footer() {
             </li>
             <li className="flex items-start gap-3">
               <MessageCircle size={18} className="mt-1 text-brand-500 shrink-0" />
-              <span>glencoeexim@gmail.com</span>
+              <span>info@glencoeexim.com</span>
             </li>
             <li className="flex items-start gap-3 text-sm">
               <span className="w-1.5 h-1.5 rounded-full bg-brand-500 mt-2 shrink-0"></span>
@@ -209,7 +216,7 @@ export function Footer() {
       </div>
       
       <div className="container-custom mt-20 pt-8 border-t border-earth-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-earth-500">
-        <p>© 2026 Glencoee xim. All rights reserved.</p>
+        <p>© 2026 GLENCOE EXIM. All rights reserved.</p>
         <div className="flex gap-6">
           <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
           <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
@@ -232,7 +239,7 @@ export function StickyContactBar() {
       </div>
       <span className="opacity-30">|</span>
       <div className="flex items-center gap-1.5 shrink-0">
-        <span>✉️ glencoeexim@gmail.com</span>
+        <span>✉️ info@glencoeexim.com</span>
       </div>
       <span className="hidden md:inline-block tag-organic bg-[#A7C957] text-[#1B2A1D] px-2 py-0.5 rounded ml-2 scale-90">OPEN FOR EXPORT</span>
     </div>

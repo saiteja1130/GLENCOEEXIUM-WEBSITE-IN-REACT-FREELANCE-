@@ -43,7 +43,7 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] text-earth-400 font-extrabold uppercase tracking-[0.2em]">Email Inquiry</p>
-                  <p className="text-xl font-bold text-earth-900 italic">glencoeexim@gmail.com</p>
+                  <p className="text-xl font-bold text-earth-900 italic">info@glencoeexim.com</p>
                 </div>
               </div>
               <div className="flex items-center gap-6 group">

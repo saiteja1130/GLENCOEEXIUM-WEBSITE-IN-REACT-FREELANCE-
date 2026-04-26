@@ -124,7 +124,7 @@ export function ProductDetails() {
                 <Send size={20} className="ml-2 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </Link>
               <a 
-                href={`https://wa.me/+916309171771?text=Hi! I would like to inquire about the ${encodeURIComponent(product.name)} from Glencoee xim.`} 
+                href={`https://wa.me/+916309171771?text=Hi! I would like to inquire about the ${encodeURIComponent(product.name)} from GLENCOE EXIM.`} 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="btn btn-outline border-earth-200 text-earth-700 font-bold tracking-tight px-10 py-5 text-lg w-full sm:w-auto"

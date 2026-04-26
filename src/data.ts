@@ -7,7 +7,7 @@ export const products: Product[] = [
     name: "Alphonso Mango",
     shortDescription: "The king of mangoes. Note: All types of mangoes are available with us.",
     fullDescription: "Premium Alphonso mangoes, known globally for their rich, creamy, tender texture and delicate, non-fibrous, juicy pulp. We proudly offer ALL varieties of mangoes for export.",
-    image: "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/alphonso_mango.jpg",
     category: "Fruits",
     features: ["All Varieties Available", "Rich Taste", "Aromatic"],
     specifications: { "Variety": "Alphonso", "Origin": "India" }
@@ -17,7 +17,7 @@ export const products: Product[] = [
     name: "Banganapalli Mango",
     shortDescription: "Sweet, fiberless, and premium quality Banganapalli mangoes.",
     fullDescription: "Large-sized mangoes with golden-yellow skin and fiberless firm flesh. Perfect for slicing and desserts. We supply all varieties of Indian mangoes.",
-    image: "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/banganapalli_mango.jpg",
     category: "Fruits",
     features: ["All Varieties Available", "Fiberless", "Sweet"],
     specifications: { "Variety": "Banganapalli", "Origin": "India" }
@@ -27,7 +27,7 @@ export const products: Product[] = [
     name: "Kesar Mango",
     shortDescription: "Famous for its vibrant saffron color and distinct sweet flavor.",
     fullDescription: "Gir Kesar mangoes are highly sought after for their intense aroma and divine sweetness. We cater to all your mango requirements, offering every commercial variety.",
-    image: "https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/kesar_mango.jpg",
     category: "Fruits",
     features: ["All Varieties Available", "Saffron Hue", "Intense Aroma"],
     specifications: { "Variety": "Kesar", "Origin": "India" }
@@ -87,7 +87,7 @@ export const products: Product[] = [
     name: "Black Grapes",
     shortDescription: "Sweet, seedless black grapes.",
     fullDescription: "Freshly harvested seedless black grapes full of flavor and nutrients.",
-    image: "https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/black_grapes.jpg",
     category: "Fruits",
     features: ["Seedless", "Sweet", "Fresh"],
     specifications: { "Type": "Black Seedless", "Origin": "Local Orchards" }
@@ -107,7 +107,7 @@ export const products: Product[] = [
     name: "Watermelon",
     shortDescription: "Hydrating, sweet red-fleshed watermelons.",
     fullDescription: "Large, juicy watermelons perfect for hot seasons with incredibly sweet red flesh.",
-    image: "https://images.unsplash.com/photo-1589984662646-e7b2e4962f18?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/watermelon.jpg",
     category: "Fruits",
     features: ["Hydrating", "Sweet", "Fresh"],
     specifications: { "Flesh Color": "Deep Red", "Type": "Striped" }
@@ -137,7 +137,7 @@ export const products: Product[] = [
     name: "Orange",
     shortDescription: "Citrusy, sweet and tangy fresh oranges.",
     fullDescription: "Juicy oranges bursting with Vitamin C, perfect for juicing or eating fresh.",
-    image: "https://images.unsplash.com/photo-1549888834-3ec93abae044?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/orange.jpg",
     category: "Fruits",
     features: ["Juicy", "Citrus", "Tangy"],
     specifications: { "Variety": "Nagpur/Kinnow", "Grade": "Premium" }
@@ -229,7 +229,7 @@ export const products: Product[] = [
     name: "Tomato",
     shortDescription: "Red, juicy and plump farm tomatoes.",
     fullDescription: "High-quality red tomatoes picked at peak ripeness for ultimate juiciness and flavor.",
-    image: "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/tomato.jpg",
     category: "Vegetables",
     features: ["Red", "Juicy", "Fresh"],
     specifications: { "Type": "Tomato", "Quality": "Premium" }
@@ -277,228 +277,358 @@ export const products: Product[] = [
 
   // SPICES
   {
-    id: "spice-turmeric",
-    name: "Turmeric Powder",
-    shortDescription: "Golden, pure and aromatic turmeric.",
-    fullDescription: "High-curcumin pure turmeric powder, naturally processed from the finest Indian rhizomes.",
-    image: "/images/products/turmeric.png",
+    id: "spice-cumin",
+    name: "Cumin Seeds (Jeera)",
+    shortDescription: "Premium whole cumin seeds from Rajasthan and Gujarat.",
+    fullDescription: "Intensely aromatic whole cumin seeds sourced from the finest farms in Rajasthan and Gujarat. An essential base for global cuisines.",
+    image: "/images/products/cumin_seeds.png",
     category: "Spices",
-    features: ["High Curcumin", "Pure", "Golden"],
-    specifications: { "Form": "Powder", "Purity": "100%" }
+    features: ["Aromatic", "Premium Grade", "Fresh Harvest"],
+    specifications: { "Variety": "Jeera", "Origin": "Rajasthan/Gujarat" }
   },
   {
     id: "spice-chilli",
     name: "Red Chilli Powder",
-    shortDescription: "Fiery red and intensely spicy chilli powder.",
-    fullDescription: "Authentic, bright red chilli powder made from premium dried chillies. High heat value.",
+    shortDescription: "Sannam S4, Byadgi, and Guntur variants available.",
+    fullDescription: "Fiery red and intensely spicy chilli powder made from premium variants like Sannam S4, Byadgi, and Guntur chillies.",
     image: "/images/products/red_chilli.png",
     category: "Spices",
     features: ["Spicy", "Bright Red", "Authentic"],
-    specifications: { "Form": "Powder", "Heat": "High" }
+    specifications: { "Variants": "Sannam S4, Byadgi, Guntur", "Heat": "High" }
   },
   {
-    id: "spice-coriander",
-    name: "Coriander Powder",
-    shortDescription: "Earthy and aromatic coriander powder.",
-    fullDescription: "Finely ground coriander seeds offering a citrusy and earthy flavor to curries.",
-    image: "/images/products/coriander_powder.webp",
+    id: "spice-turmeric",
+    name: "Turmeric (Haldi)",
+    shortDescription: "Alleppey and Madras variety turmeric with high curcumin.",
+    fullDescription: "Pure and aromatic turmeric available in Alleppey and Madras varieties, known for high curcumin content.",
+    image: "/images/products/turmeric.png",
     category: "Spices",
-    features: ["Earthy", "Citrusy aroma", "Pure"],
-    specifications: { "Form": "Powder", "Origin": "India" }
-  },
-  {
-    id: "spice-jeera",
-    name: "Cumin Seeds (Jeera)",
-    shortDescription: "Premium whole cumin seeds.",
-    fullDescription: "Intensely aromatic whole cumin seeds, an essential base for almost every Indian dish.",
-    image: "/images/products/cumin_seeds.png",
-    category: "Spices",
-    features: ["Whole Seeds", "Aromatic", "Essential"],
-    specifications: { "Form": "Whole", "Type": "Jeera" }
+    features: ["High Curcumin", "Pure", "Medicinal"],
+    specifications: { "Variety": "Alleppey/Madras", "Purity": "100%" }
   },
   {
     id: "spice-black-pepper",
-    name: "Black Pepper",
-    shortDescription: "Bold and pungent black peppercorns.",
-    fullDescription: "The king of spices. Bold, pungent, and aromatic black peppercorns from South India.",
+    name: "Black Pepper (Kali Mirch)",
+    shortDescription: "Bold Malabar black peppercorns.",
+    fullDescription: "The king of spices. Bold, pungent, and aromatic black peppercorns sourced from the Malabar region.",
     image: "/images/products/black_pepper.png",
     category: "Spices",
     features: ["Bold", "Pungent", "King of Spices"],
-    specifications: { "Form": "Whole", "Origin": "South India" }
+    specifications: { "Variety": "Malabar", "Form": "Whole" }
   },
   {
-    id: "spice-cardamom",
-    name: "Cardamom (Elaichi)",
-    shortDescription: "Fragrant green cardamom pods.",
-    fullDescription: "Premium green cardamom with intense sweet and floral aromas.",
-    image: "/images/products/cardamom.png",
+    id: "spice-coriander",
+    name: "Coriander (Dhania)",
+    shortDescription: "Earthy and aromatic coriander seeds and powder.",
+    fullDescription: "Finely ground coriander seeds offering a citrusy and earthy flavor, essential for traditional cooking.",
+    image: "/images/products/coriander_powder.webp",
     category: "Spices",
-    features: ["Floral", "Sweet Aroma", "Green Pods"],
-    specifications: { "Form": "Whole", "Type": "Green" }
+    features: ["Earthy", "Citrusy aroma", "Pure"],
+    specifications: { "Form": "Whole/Powder", "Origin": "India" }
   },
   {
-    id: "spice-cloves",
-    name: "Cloves (Laung)",
-    shortDescription: "Strong, warm and sweet cloves.",
-    fullDescription: "Handpicked dried flower buds with a highly aromatic, warm, and sweet flavor.",
-    image: "/images/products/cloves.png",
+    id: "spice-ginger",
+    name: "Ginger (Adrak)",
+    shortDescription: "Premium Cochin ginger with intense flavor.",
+    fullDescription: "High-quality Cochin ginger, known for its strong aroma and sharp, spicy flavor profile.",
+    image: "/images/products/ginger.jpg",
     category: "Spices",
-    features: ["Aromatic", "Warm", "Handpicked"],
-    specifications: { "Form": "Whole", "Type": "Laung" }
-  },
-  {
-    id: "spice-cinnamon",
-    name: "Cinnamon (Dalchini)",
-    shortDescription: "Sweet and woody cinnamon sticks.",
-    fullDescription: "High-quality cinnamon bark with a delicate, sweet, and woody flavor.",
-    image: "/images/products/cinnamon.png",
-    category: "Spices",
-    features: ["Woody", "Sweet", "Bark"],
-    specifications: { "Form": "Sticks", "Quality": "Premium" }
-  },
-  {
-    id: "spice-mustard",
-    name: "Mustard Seeds",
-    shortDescription: "Pungent black mustard seeds.",
-    fullDescription: "Tiny, robust black mustard seeds used widely for tempering and pickling.",
-    image: "/images/products/mustard_seeds.png",
-    category: "Spices",
-    features: ["Pungent", "Tempering", "Tiny"],
-    specifications: { "Form": "Whole", "Color": "Black" }
+    features: ["Intense Aroma", "Spicy", "Fresh"],
+    specifications: { "Variety": "Cochin", "Origin": "India" }
   },
   {
     id: "spice-fenugreek",
-    name: "Fenugreek Seeds",
+    name: "Fenugreek (Methi)",
     shortDescription: "Bitter-sweet golden fenugreek seeds.",
     fullDescription: "Golden-brown seeds known for their slight bitterness and numerous health benefits.",
     image: "/images/products/fenugreek_seeds.png",
     category: "Spices",
     features: ["Bitter-Sweet", "Healthy", "Golden"],
-    specifications: { "Form": "Whole", "Type": "Methi" }
+    specifications: { "Local Name": "Methi", "Type": "Seeds" }
+  },
+  {
+    id: "spice-fennel",
+    name: "Fennel (Saunf)",
+    shortDescription: "Sweet and aromatic fennel seeds.",
+    fullDescription: "High shipment volumes to USA and Canada. Sweet, aromatic seeds used in culinary and medicinal applications.",
+    image: "/images/products/fennel.jpg",
+    category: "Spices",
+    features: ["Sweet", "Digestive", "Aromatic"],
+    specifications: { "Variety": "Saunf", "Export": "USA/Canada" }
+  },
+  {
+    id: "spice-cardamom",
+    name: "Cardamom (Elaichi)",
+    shortDescription: "Premium green cardamom from Kerala.",
+    fullDescription: "Premium green cardamom with intense sweet and floral aromas, sourced from the lush plantations of Kerala.",
+    image: "/images/products/cardamom.png",
+    category: "Spices",
+    features: ["Floral", "Sweet Aroma", "Green Pods"],
+    specifications: { "Origin": "Kerala", "Type": "Green" }
+  },
+  {
+    id: "spice-mustard",
+    name: "Mustard Seeds/Oil",
+    shortDescription: "Strong demand in USA and Australia.",
+    fullDescription: "Tiny, robust mustard seeds and oil, widely used for tempering and as a flavor enhancer in global cuisines.",
+    image: "/images/products/mustard_seeds.png",
+    category: "Spices",
+    features: ["Pungent", "Robust", "Premium"],
+    specifications: { "Type": "Seeds/Oil", "Export": "USA/Australia" }
   },
 
-  // // COFFEE & TEA
-  // {
-  //   id: "bev-assam-tea",
-  //   name: "Premium Assam Tea",
-  //   shortDescription: "Strong, malty and full-bodied black tea.",
-  //   fullDescription: "Rich and robust black tea leaves sourced directly from the finest estates in Assam.",
-  //   image: "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&q=80&w=800",
-  //   category: "Coffee & Tea",
-  //   features: ["Strong", "Malty", "Black Tea"],
-  //   specifications: { "Type": "Loose Leaf", "Origin": "Assam" }
-  // },
-  // {
-  //   id: "bev-darjeeling-tea",
-  //   name: "Darjeeling Tea",
-  //   shortDescription: "The 'Champagne of Teas' with floral notes.",
-  //   fullDescription: "Light, floral, and highly aromatic Darjeeling tea for the perfect afternoon cup.",
-  //   image: "https://images.unsplash.com/photo-1563822249548-9a72b6353cd1?auto=format&fit=crop&q=80&w=800",
-  //   category: "Coffee & Tea",
-  //   features: ["Floral", "Aromatic", "Premium"],
-  //   specifications: { "Type": "Loose Leaf", "Origin": "Darjeeling" }
-  // },
-  // {
-  //   id: "bev-filter-coffee",
-  //   name: "South Indian Filter Coffee",
-  //   shortDescription: "Authentic roasted coffee blended with chicory.",
-  //   fullDescription: "The traditional strong South Indian filter coffee powder for a perfect morning brew.",
-  //   image: "https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=800",
-  //   category: "Coffee & Tea",
-  //   features: ["Strong", "Authentic Blend", "Roasted"],
-  //   specifications: { "Type": "Powder", "Blend": "Coffee & Chicory" }
-  // },
+  // COFFEE
   {
-    id: "bev-green-tea",
-    name: "Organic Green Tea",
-    shortDescription: "Healthy, antioxidant-rich green tea.",
-    fullDescription: "Unfermented organic green tea leaves promoting health, wellness, and a refreshing taste.",
-    image: "https://images.unsplash.com/photo-1627435601361-ec2ce5072fac?auto=format&fit=crop&q=80&w=800",
+    id: "coffee-malabar",
+    name: "Monsooned Malabar",
+    shortDescription: "Aged Robusta with earthy notes.",
+    fullDescription: "Unique aged Robusta coffee from the Malabar coast, known for its distinct earthy profile and low acidity.",
+    image: "/images/products/monsooned_malabar.jpg",
     category: "Coffee & Tea",
-    features: ["Healthy", "Antioxidants", "Organic"],
-    specifications: { "Type": "Loose Leaf", "Processing": "Unfermented" }
+    features: ["Aged", "Earthy", "Low Acidity"],
+    specifications: { "Type": "Robusta", "Process": "Monsooned" }
   },
   {
-    id: "bev-arabica",
-    name: "Arabica Coffee Beans",
-    shortDescription: "Smooth, premium whole Arabica beans.",
-    fullDescription: "High-altitude grown Arabica beans with a smooth, sweet, and complex flavor profile.",
-    image: "https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=800",
+    id: "coffee-kaapi",
+    name: "Kaapi Royale",
+    shortDescription: "Premium Robusta for espresso crema.",
+    fullDescription: "Premium Robusta beans perfect for creating a rich espresso crema with a bold flavor.",
+    image: "/images/products/kaapi_royale.jpg",
     category: "Coffee & Tea",
-    features: ["Smooth", "Whole Beans", "Premium"],
-    specifications: { "Form": "Whole Bean", "Type": "Arabica" }
+    features: ["Bold", "Espresso Grade", "Rich Crema"],
+    specifications: { "Type": "Robusta", "Grade": "Premium" }
+  },
+  {
+    id: "coffee-araku",
+    name: "Araku Valley Arabica",
+    shortDescription: "Specialty organic Arabica.",
+    fullDescription: "Sustainably grown specialty organic Arabica coffee from the Araku Valley, known for its mild and fruity notes.",
+    image: "/images/products/araku_arabica.jpg",
+    category: "Coffee & Tea",
+    features: ["Organic", "Specialty", "Fruity Notes"],
+    specifications: { "Type": "Arabica", "Origin": "Araku Valley" }
+  },
+  {
+    id: "coffee-mysore",
+    name: "Mysore Nuggets",
+    shortDescription: "Fine Arabica with nutty flavor.",
+    fullDescription: "Premium Arabica nuggets from Mysore, offering a smooth body and a distinct nutty finish.",
+    image: "/images/products/mysore_nuggets.jpg",
+    category: "Coffee & Tea",
+    features: ["Smooth Body", "Nutty", "Fine Grade"],
+    specifications: { "Type": "Arabica", "Grade": "Nuggets" }
+  },
+  {
+    id: "coffee-coorg",
+    name: "Coorg Robusta",
+    shortDescription: "Bold, high-yield export staple.",
+    fullDescription: "Bold and strong Robusta coffee from Coorg, a staple in global coffee exports.",
+    image: "/images/products/coorg_robusta.webp",
+    category: "Coffee & Tea",
+    features: ["Bold", "Strong", "Export Staple"],
+    specifications: { "Type": "Robusta", "Origin": "Coorg" }
+  },
+  {
+    id: "coffee-chikmagalur",
+    name: "Chikmagalur Arabica",
+    shortDescription: "Mild, floral profile Arabica.",
+    fullDescription: "Premium Arabica from the historic Chikmagalur region, known for its mild flavor and floral aroma.",
+    image: "/images/products/chikmagalur_arabica.jpg",
+    category: "Coffee & Tea",
+    features: ["Mild", "Floral", "Historic"],
+    specifications: { "Type": "Arabica", "Origin": "Chikmagalur" }
+  },
+  {
+    id: "coffee-wayanad",
+    name: "Wayanad Robusta",
+    shortDescription: "Disease-resistant, strong body.",
+    fullDescription: "Robust and strong-bodied coffee from Wayanad, known for its resistance and consistent quality.",
+    image: "/images/products/wayanad_robusta.jpg",
+    category: "Coffee & Tea",
+    features: ["Strong Body", "Resilient", "Natural"],
+    specifications: { "Type": "Robusta", "Origin": "Wayanad" }
+  },
+  {
+    id: "coffee-koraput",
+    name: "Koraput Arabica",
+    shortDescription: "Emerging Odisha specialty.",
+    fullDescription: "An emerging specialty Arabica from the Koraput region in Odisha, gaining global recognition.",
+    image: "/images/products/koraput_arabica.jpg",
+    category: "Coffee & Tea",
+    features: ["Specialty", "Emerging", "Unique"],
+    specifications: { "Type": "Arabica", "Origin": "Koraput, Odisha" }
+  },
+  {
+    id: "coffee-bababudangiri",
+    name: "Bababudangiri Arabica",
+    shortDescription: "Historic, high-altitude Arabica.",
+    fullDescription: "Historic high-altitude Arabica from the birthplace of coffee in India, Bababudangiri hills.",
+    image: "/images/products/bababudangiri_arabica.jpg",
+    category: "Coffee & Tea",
+    features: ["High Altitude", "Historic", "Premium"],
+    specifications: { "Type": "Arabica", "Origin": "Bababudangiri" }
+  },
+  {
+    id: "coffee-hue",
+    name: "Hue Hue Puilo",
+    shortDescription: "Rare Robusta variant.",
+    fullDescription: "A rare and sought-after Robusta variant known for its unique flavor profile.",
+    image: "/images/products/hue_hue_puilo.jpg",
+    category: "Coffee & Tea",
+    features: ["Rare", "Unique", "Gourmet"],
+    specifications: { "Type": "Robusta", "Variety": "Hue Hue Puilo" }
   },
 
-  // MARINE PRODUCTS
+  // MARINE
   {
-    id: "marine-prawns",
-    name: "Fresh Prawns",
-    shortDescription: "Juicy, premium export-quality prawns.",
-    fullDescription: "Freshly caught, cleaned, and perfectly frozen premium prawns ready for global export.",
-    image: "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&q=80&w=800",
+    id: "marine-vannamei",
+    name: "Frozen Vannamei Shrimp",
+    shortDescription: "India's top exported shrimp variety.",
+    fullDescription: "Premium export-quality Vannamei shrimp, frozen at source to maintain peak freshness and texture.",
+    image: "/images/products/vannamei_shrimp.jpg",
     category: "Marine Products",
-    features: ["Export Grade", "Fresh", "Cleaned"],
-    specifications: { "Type": "Seafood", "State": "Frozen/Fresh" }
+    features: ["Top Exporter", "Fresh Frozen", "Premium"],
+    specifications: { "Type": "Vannamei", "State": "Frozen" }
   },
   {
-    id: "marine-rohu",
-    name: "Rohu Fish",
-    shortDescription: "Fresh river Rohu fish.",
-    fullDescription: "Highly popular freshwater Rohu fish noted for its excellent taste and nutritional value.",
-    image: "/images/products/rohu.jpg",
+    id: "marine-black-tiger",
+    name: "Frozen Black Tiger Shrimp",
+    shortDescription: "Large, flavorful Black Tiger shrimp.",
+    fullDescription: "Highly sought-after Black Tiger shrimp known for its large size and intense flavor.",
+    image: "/images/products/black_tiger_shrimp.jpg",
     category: "Marine Products",
-    features: ["Freshwater", "Popular", "Nutritious"],
-    specifications: { "Type": "Fish", "Habitat": "River" }
+    features: ["Large Size", "Flavorful", "Export Grade"],
+    specifications: { "Type": "Black Tiger", "State": "Frozen" }
   },
   {
-    id: "marine-katla",
-    name: "Katla Fish",
-    shortDescription: "Large, tasty freshwater Katla.",
-    fullDescription: "Premium Katla fish sourced from hygienic aquatic farms. Renowned for its soft texture.",
-    image: "https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?auto=format&fit=crop&q=80&w=800",
+    id: "marine-whiteleg",
+    name: "Frozen Whiteleg Shrimp",
+    shortDescription: "Popular and versatile whiteleg shrimp.",
+    fullDescription: "Consistent quality whiteleg shrimp, perfect for a variety of culinary applications.",
+    image: "/images/products/whiteleg_shrimp.jpg",
     category: "Marine Products",
-    features: ["Freshwater", "Soft Texture", "Healthy"],
-    specifications: { "Type": "Fish", "Origin": "Farmed/River" }
+    features: ["Versatile", "Consistent Quality", "Fresh"],
+    specifications: { "Type": "Whiteleg", "State": "Frozen" }
   },
   {
-    id: "marine-crabs",
-    name: "Fresh Crabs",
-    shortDescription: "Meaty, hard-shell crabs.",
-    fullDescription: "High-quality, meaty crabs caught fresh and processed stringently for export.",
-    image: "/images/products/crabs.png",
+    id: "marine-indian-white",
+    name: "Frozen Indian White Shrimp",
+    shortDescription: "Authentic Indian white shrimp.",
+    fullDescription: "Premium Indian white shrimp sourced from clean coastal waters and frozen for export.",
+    image: "/images/products/indian_white_shrimp.jpg",
     category: "Marine Products",
-    features: ["Meaty", "Export Grade", "Fresh"],
-    specifications: { "Type": "Crab", "Quality": "Premium" }
+    features: ["Authentic", "Coastal Sourced", "Fresh"],
+    specifications: { "Type": "Indian White", "State": "Frozen" }
   },
   {
-    id: "marine-pomfret",
-    name: "Pomfret Fish",
-    shortDescription: "Delicate and highly sought-after Pomfret.",
-    fullDescription: "Silver and Black Pomfret available, known for their delicate flavor and single bone.",
-    image: "/images/products/pomfret.png",
+    id: "marine-ribbonfish",
+    name: "Frozen Ribbonfish",
+    shortDescription: "Premium finfish for global markets.",
+    fullDescription: "Export-grade Ribbonfish, carefully processed and frozen to preserve its delicate flavor.",
+    image: "/images/products/ribbonfish.jpg",
     category: "Marine Products",
-    features: ["Delicate Flavor", "Single Bone", "Premium"],
-    specifications: { "Type": "Fish", "Variety": "Silver/Black" }
+    features: ["Premium Finfish", "Export Grade", "Cleaned"],
+    specifications: { "Type": "Ribbonfish", "State": "Frozen" }
   },
   {
-    id: "marine-seer",
-    name: "Seer Fish (Vanjaram)",
-    shortDescription: "Thick, fleshy King Fish.",
-    fullDescription: "Also known as Vanjaram, this King Fish is famous for its thick slices and high omega-3 content.",
-    image: "/images/products/seer_fish.jpg",
+    id: "marine-mackerel",
+    name: "Frozen Indian Mackerel",
+    shortDescription: "Flavorful and nutritious mackerel.",
+    fullDescription: "Freshly caught Indian Mackerel, rich in Omega-3 and perfectly frozen for export.",
+    image: "/images/products/mackerel.jpg",
     category: "Marine Products",
-    features: ["Fleshy", "Omega-3", "King Fish"],
-    specifications: { "Type": "Fish", "Cuts": "Steak/Whole" }
+    features: ["Omega-3 Rich", "Flavorful", "Nutritious"],
+    specifications: { "Type": "Mackerel", "State": "Frozen" }
   },
   {
-    id: "marine-dry-fish",
-    name: "Dried Fish",
-    shortDescription: "Traditionally sun-dried seafood.",
-    fullDescription: "Authentic, naturally sun-dried fish preserved using traditional salting methods without chemicals.",
-    image: "/images/products/dried_fish.jpg",
+    id: "marine-squid",
+    name: "Frozen Squid",
+    shortDescription: "Whole and cleaned squid varieties.",
+    fullDescription: "Premium quality squid available in whole or cleaned versions for diverse market needs.",
+    image: "/images/products/squid.jpg",
     category: "Marine Products",
-    features: ["Sun-Dried", "Traditional", "Chemical Free"],
-    specifications: { "Type": "Dried Seafood", "Preservation": "Salted" }
+    features: ["Whole/Cleaned", "Tender", "Fresh"],
+    specifications: { "Type": "Squid", "State": "Frozen" }
+  },
+  {
+    id: "marine-cuttlefish",
+    name: "Frozen Cuttlefish",
+    shortDescription: "Whole or sliced cuttlefish.",
+    fullDescription: "Export-quality cuttlefish processed into whole or slice forms as per requirement.",
+    image: "/images/products/cuttlefish.jpg",
+    category: "Marine Products",
+    features: ["Whole/Sliced", "Export Quality", "Fresh"],
+    specifications: { "Type": "Cuttlefish", "State": "Frozen" }
+  },
+  {
+    id: "marine-octopus",
+    name: "Frozen Octopus",
+    shortDescription: "Premium frozen octopus.",
+    fullDescription: "Carefully selected and frozen octopus, maintaining its natural texture and flavor.",
+    image: "/images/products/octopus.jpg",
+    category: "Marine Products",
+    features: ["Premium", "Natural Texture", "Fresh"],
+    specifications: { "Type": "Octopus", "State": "Frozen" }
+  },
+  {
+    id: "marine-dry-shrimp",
+    name: "Dried Shrimp",
+    shortDescription: "Value-added sun-dried shrimp.",
+    fullDescription: "Traditionally sun-dried shrimp, offering an intense flavor and long shelf life.",
+    image: "/images/products/dried_shrimp.jpg",
+    category: "Marine Products",
+    features: ["Sun-Dried", "Value-Added", "Flavorful"],
+    specifications: { "Type": "Dried Shrimp", "Process": "Sun-Dried" }
+  },
+  {
+    id: "marine-fish-meal",
+    name: "Fish Meal and Shrimp Feed",
+    shortDescription: "High-protein aquatic feed.",
+    fullDescription: "Premium grade fish meal and shrimp feed for sustainable aquaculture.",
+    image: "/images/products/fish_meal.jpg",
+    category: "Marine Products",
+    features: ["High Protein", "Aquaculture Grade", "Nutritious"],
+    specifications: { "Type": "Feed", "Protein Content": "High" }
+  },
+  {
+    id: "marine-lobster",
+    name: "Live/Chilled Lobsters",
+    shortDescription: "Premium lobsters for gourmet markets.",
+    fullDescription: "Freshly caught live or chilled lobsters, processed for premium global markets.",
+    image: "/images/products/lobsters.jpg",
+    category: "Marine Products",
+    features: ["Live/Chilled", "Gourmet Grade", "Fresh"],
+    specifications: { "Type": "Lobster", "State": "Live/Chilled" }
+  },
+  {
+    id: "marine-hilsa",
+    name: "Basmati Patta (Hilsa Fish)",
+    shortDescription: "The king of fish, Hilsa.",
+    fullDescription: "Premium Hilsa fish, highly valued for its unique taste and delicate texture.",
+    image: "/images/products/hilsa_fish.jpg",
+    category: "Marine Products",
+    features: ["King of Fish", "Unique Taste", "Delicate"],
+    specifications: { "Type": "Hilsa", "Local Name": "Basmati Patta" }
+  },
+  {
+    id: "marine-pangasius",
+    name: "Freshwater Pangasius (Panga)",
+    shortDescription: "Versatile freshwater fish.",
+    fullDescription: "Hygienically farmed Pangasius fish, known for its mild flavor and white fillets.",
+    image: "/images/products/pangasius.png",
+    category: "Marine Products",
+    features: ["Farmed", "Mild Flavor", "White Fillets"],
+    specifications: { "Type": "Pangasius", "Origin": "Freshwater" }
+  },
+  {
+    id: "marine-aquarium",
+    name: "Ornamental Aquarium Fish",
+    shortDescription: "Vibrant ornamental fish for export.",
+    fullDescription: "A wide variety of vibrant and healthy ornamental aquarium fish for global markets.",
+    image: "/images/products/aquarium_fish.jpg",
+    category: "Marine Products",
+    features: ["Vibrant", "Healthy", "Wide Variety"],
+    specifications: { "Type": "Ornamental", "Target": "Aquariums" }
   },
   // COW DUNG & OTHERS
   {
@@ -535,10 +665,10 @@ export const products: Product[] = [
 
 export const galleryImages: GalleryImage[] = [
   { id: "1", url: "https://images.unsplash.com/photo-1592919016327-51968d9d5ca4?auto=format&fit=crop&q=80&w=800", title: "Organic Fertilizer Production", category: "Facility" },
-  { id: "2", url: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800", title: "Sustainable Farm Harvesting", category: "Farming" },
-  { id: "3", url: "https://images.unsplash.com/photo-1628151015968-3a4429e9ef04?auto=format&fit=crop&q=80&w=800", title: "Fresh Vegetables Export", category: "Products" },
+  { id: "2", url: "/images/gallery/farm_harvesting.jpg", title: "Sustainable Farm Harvesting", category: "Farming" },
+  { id: "3", url: "/images/gallery/veg_export.jpg", title: "Fresh Vegetables Export", category: "Products" },
   { id: "4", url: "https://images.unsplash.com/photo-1590505681530-1838adcad056?auto=format&fit=crop&q=80&w=800", title: "Quality Sorted Lemons", category: "Quality" },
-  { id: "5", url: "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&q=80&w=800", title: "Premium Mango Sorting", category: "Packaging" },
+  { id: "5", url: "/images/gallery/mango_sorting.jpg", title: "Premium Mango Sorting", category: "Packaging" },
   { id: "6", url: "https://images.unsplash.com/photo-1530507629858-e4977d33e9e9?auto=format&fit=crop&q=80&w=800", title: "Global Logistics Network", category: "Logistics" }
 ];
 
@@ -547,7 +677,7 @@ export const testimonials: Testimonial[] = [
     id: "1",
     name: "Dr. Robert Chen",
     role: "Agricultural Scientist, Singapore",
-    content: "The quality of organic fertilizer provided by Glencoee xim is exceptional. Our soil tests showed significant improvements in microbial activity within just one season.",
+    content: "The quality of organic fertilizer provided by GLENCOE EXIM is exceptional. Our soil tests showed significant improvements in microbial activity within just one season.",
     image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150"
   },
   {
@@ -568,7 +698,7 @@ export const testimonials: Testimonial[] = [
     id: "4",
     name: "Sarah Tanaka",
     role: "Organic Trader, Japan",
-    content: "Japanese standards for organic imports are very strict. Glencoee xim has consistently met all our phytosanitary requirements with their premium spices.",
+    content: "Japanese standards for organic imports are very strict. GLENCOE EXIM has consistently met all our phytosanitary requirements with their premium spices.",
     image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150"
   },
   {
@@ -582,7 +712,7 @@ export const testimonials: Testimonial[] = [
     id: "6",
     name: "Marie Dubois",
     role: "Culinary Consultant, France",
-    content: "The spices from Glencoee xim bring an authentic Indian flavor to our gourmet dishes. The turmeric and cardamom are particularly potent and aromatic.",
+    content: "The spices from GLENCOE EXIM bring an authentic Indian flavor to our gourmet dishes. The turmeric and cardamom are particularly potent and aromatic.",
     image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150"
   },
   {
@@ -610,7 +740,7 @@ export const testimonials: Testimonial[] = [
     id: "10",
     name: "Sofia Rossi",
     role: "Food Safety Auditor, Italy",
-    content: "Glencoee xim's commitment to food safety and organic standards is evident in every batch. They are leaders in sustainable agricultural exports.",
+    content: "GLENCOE EXIM's commitment to food safety and organic standards is evident in every batch. They are leaders in sustainable agricultural exports.",
     image: "https://images.unsplash.com/photo-1531123897727-8f129e16fd3c?auto=format&fit=crop&q=80&w=150"
   }
 ];
