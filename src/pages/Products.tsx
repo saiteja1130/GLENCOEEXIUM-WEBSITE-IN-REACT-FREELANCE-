@@ -40,7 +40,45 @@ export function Products() {
         breadcrumb="Our Products" 
         bgImage="/images/Page%20Banner.png" 
       />
-      <div className="container-custom px-6 space-y-20">
+      <div className="container-custom px-6 space-y-12">
+        <FadeIn delay={0.2}>
+          <div className="relative mb-16 overflow-hidden">
+            <div className="bg-earth-900 rounded-[2.5rem] p-10 md:p-16 relative overflow-hidden border border-brand-900 shadow-2xl">
+              {/* Abstract Background Art */}
+              <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-brand-600/10 rounded-full blur-[100px] -translate-y-1/2"></div>
+              
+              <div className="relative z-10 grid lg:grid-cols-3 gap-12 items-center">
+                <div className="lg:col-span-2 space-y-6">
+                  <div className="inline-flex items-center gap-3 bg-yellow-400/10 border border-yellow-400/20 px-5 py-2 rounded-full">
+                    <Star size={14} className="text-yellow-400 fill-yellow-400" />
+                    <span className="text-[11px] font-black uppercase tracking-[0.3em] text-yellow-400">Total Selection Commitment</span>
+                  </div>
+                  
+                  <h2 className="text-4xl md:text-6xl font-display font-bold text-white tracking-tight">
+                    Every Variety. <span className="text-brand-400">Every Source.</span> <span className="text-yellow-400 italic">Everywhere.</span>
+                  </h2>
+                  
+                  <p className="text-earth-300 text-xl leading-relaxed font-medium max-w-3xl">
+                    While our catalog showcases excellence, we facilitate the export of **all Indian varieties** of fruits, vegetables, marine products, and spices. We are your one-stop bridge to India's agricultural diversity.
+                  </p>
+                </div>
+                
+                <div className="flex flex-col gap-4">
+                  {[
+                    '✓ All Seasonal Fruits Variety',
+                    '✓ All Leafy & Root Vegetables',
+                    '✓ Full Range Marine Seafood',
+                    '✓ Complete Indian Spice Library'
+                  ].map((text, i) => (
+                    <div key={i} className="bg-white/5 backdrop-blur-sm border border-white/10 px-6 py-4 rounded-xl text-brand-50 text-sm font-bold uppercase tracking-widest hover:bg-brand-600/20 transition-colors cursor-default">
+                      {text}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </FadeIn>
         {categories.map((category) => (
           <div key={category} className="space-y-8">
             <div className="border-b border-earth-200 pb-4">

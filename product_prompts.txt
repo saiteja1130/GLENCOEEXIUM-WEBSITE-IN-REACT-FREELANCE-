@@ -1,0 +1,73 @@
+# GLENCOEE XIM - PRODUCT IMAGE GENERATION PROMPTS
+# Use these prompts in Midjourney, DALL-E 3, or Adobe Firefly for high-end results.
+
+# --- FRUITS CATEGORY ---
+
+PROMPT: High-end professional food photography of Alphanso Mango, golden yellow skin, sliced to show juicy fiberless pulp, creamy texture, morning sunlight, soft shadows, wooden background, 8k resolution --ar 4:3
+PROMPT: Studio shot of Banganapalli Mango, large size, golden-yellow skin, fiberless firm flesh, water droplets, clean white background, sharp focus, vibrant colors --ar 4:3
+PROMPT: Kesar Mango photography, vibrant saffron colored pulp, intense aroma visible through texture, Gir Kesar variety, cinematic lighting, rustic Indian setting --ar 4:3
+PROMPT: Totapuri Mango, unique beak-shaped silhouette, green and yellow skin, firm texture, excellent for processing, studio lighting, isolated on white --ar 4:3
+PROMPT: Dasheri Mango, long and slender shape, bright yellow skin, aromatic and sweet look, farm fresh context, soft natural light --ar 4:3
+PROMPT: Premium Cavendish Banana bunch, high-grade export quality, vibrant yellow, naturally ripened, studio background, commercial food photography --ar 4:3
+PROMPT: Royal Gala Apple, vibrant red skin, crispy texture visible, water splashes, studio lighting, mirror reflection on black surface --ar 4:3
+PROMPT: Pomegranate (Bhagwa variety), deep red juicy arils pouring out, antioxidant rich look, dark moody background, high contrast --ar 4:3
+PROMPT: Black Seedless Grapes, freshly harvested, dusty bloom on skin, juicy and sweet look, presented on a vine, macro photography --ar 4:3
+PROMPT: Green Thompson Seedless Grapes, crisp and refreshing, light green color, backlit to show semi-transparency, water droplets --ar 4:3
+PROMPT: Watermelon, large striped exterior, sliced open to show deep red juicy flesh, black seeds, summer vibe, bright natural lighting --ar 4:3
+PROMPT: Red Lady Papaya, tropical vibrant orange flesh, black seeds removed, perfectly ripe, wooden cutting board, soft morning light --ar 4:3
+PROMPT: Fresh Green Guava, crisp texture, aromatic white flesh visible, macro shot, garden background, natural sunlight --ar 4:3
+PROMPT: Premium Nagpur Orange, citrusy texture on skin, juicy segments, bright orange color, vitamin C rich aesthetic, studio lighting --ar 4:3
+PROMPT: Custard Apple (Sitaphal), creamy white flesh, bumpy green exterior, exotic fruit photography, soft shadows, premium look --ar 4:3
+
+# --- VEGETABLES CATEGORY ---
+
+PROMPT: Sorakaya (Bottle Gourd), fresh light green skin, long and tender, organic farm setting, natural morning dew, sharp focus --ar 4:3
+PROMPT: Bira Kaya (Ridge Gourd), young and green with distinct ridges, high fiber texture, traditional Indian kitchen setting, soft light --ar 4:3
+PROMPT: Vankaya (Brinjal), glossy purple skin, fresh green stem, various shapes (round and long), vibrant colors, studio lighting --ar 4:3
+PROMPT: Bendakaya (Okra), crispy and tender green pods, freshly harvested, macro shot showing fine hairs, agricultural photography --ar 4:3
+PROMPT: Dondakaya (Ivy Gourd), small green crisp gourds, basket presentation, traditional farm background, natural lighting --ar 4:3
+PROMPT: Kakarakaya (Bitter Gourd), dark green ridged texture, medicinal herb aesthetic, clean background, high detail --ar 4:3
+PROMPT: Potlakaya (Snake Gourd), long and slender, light green with white stripes, traditional vegetable layout, soft light --ar 4:3
+PROMPT: Plump Red Tomato, vine-ripened, juicy and shiny, water droplets, vibrant red, commercial food grade photography --ar 4:3
+PROMPT: Ullipaya (Red Onion), perfectly cured dry skin, pungent texture, rustic kitchen background, professional lighting --ar 4:3
+PROMPT: Pachimirchi (Green Chilli), spicy and vibrant green, sharp focus, macro shot showing texture, fiery aesthetic --ar 4:3
+PROMPT: Karivepaku (Curry Leaves), aromatic fresh green leaves on stem, macro photography, fragrant look, herbal aesthetic --ar 4:3
+PROMPT: Kothimeera (Coriander), fragrant green leaves, farm fresh bunch, morning dew, vibrant green, soft background blur --ar 4:3
+
+# --- SPICES CATEGORY ---
+
+PROMPT: Gold Turmeric Powder, high-curcumin vibrant yellow, fine texture, clay bowl, surrounding turmeric roots, cinematic lighting --ar 4:3
+PROMPT: Bright Red Chilli Powder, fiery and intense color, fine powder, wooden spoon, scattered dried chillies, high contrast --ar 4:3
+PROMPT: Coriander Powder, earthy and aromatic light brown, citrusy texture, rustic setting, soft window light --ar 4:3
+PROMPT: Whole Cumin Seeds (Jeera), intensely aromatic, macro shot showing ridges, burlap sack background, warm lighting --ar 4:3
+PROMPT: Bold Black Peppercorns, pungent and aromatic, South Indian variety, macro photography, dark moody background --ar 4:3
+PROMPT: Green Cardamom Pods (Elaichi), fragrant and fresh, vibrant green, floral aroma aesthetic, macro shot --ar 4:3
+PROMPT: Whole Cloves (Laung), handpicked dark brown buds, aromatic and warm look, artistic layout, shallow depth of field --ar 4:3
+PROMPT: Cinnamon Sticks (Dalchini), woody bark texture, sweet aesthetic, warm golden hour lighting, cinematic mood --ar 4:3
+PROMPT: Black Mustard Seeds, tiny and robust, pungent look, macro photography, scattered on dark surface --ar 4:3
+PROMPT: Fenugreek Seeds (Methi), golden-brown seeds, bitter-sweet aesthetic, traditional bowl, soft natural light --ar 4:3
+
+# --- COFFEE & TEA CATEGORY ---
+
+PROMPT: Premium Assam Black Tea, strong and malty loose leaves, dark rich color, tea estate background, aromatic steam --ar 4:3
+PROMPT: Darjeeling Tea, floral champagne notes, light green and brown leaves, premium grade, soft elegant lighting --ar 4:3
+PROMPT: South Indian Filter Coffee Powder, roasted blend with chicory, rich brown texture, brass filter context, morning vibe --ar 4:3
+PROMPT: Organic Green Tea leaves, unfermented and healthy, vibrant green, refreshing aesthetic, clean white background --ar 4:3
+PROMPT: Roasted Arabica Coffee Beans, smooth whole beans, oily sheen, high-altitude premium look, macro photography --ar 4:3
+
+# --- MARINE PRODUCTS CATEGORY ---
+
+PROMPT: Fresh Jumbo Prawns, juicy and export-ready, cleaned and glistening, ice bed background, cold blue lighting --ar 4:3
+PROMPT: Rohu Fish, fresh river harvest, silver scales glistening, nutritious look, traditional market display, sharp focus --ar 4:3
+PROMPT: Katla Fish, large freshwater variety, soft texture visible, hygienic farm context, professional seafood photography --ar 4:3
+PROMPT: Meaty Hard-Shell Crabs, fresh ocean catch, vibrant orange and blue tones, export grade, commercial seafood shot --ar 4:3
+PROMPT: Silver Pomfret Fish, delicate flavor look, glistening scales, single bone aesthetic, premium seafood presentation --ar 4:3
+PROMPT: Seer Fish (Vanjaram) steaks, thick and fleshy, omega-3 rich look, King Fish variety, clean presentation --ar 4:3
+PROMPT: Sun-Dried Fish, traditional salting method look, chemical-free aesthetic, wooden rack background, natural sunlight --ar 4:3
+PROMPT: Cleaned Squid Tubes and Rings (Calamari), tender white texture, frozen freshness, professional packaging style --ar 4:3
+
+# --- ORGANIC FERTILIZERS CATEGORY ---
+
+PROMPT: Sun-dried Cow Dung Cake, traditional organic fuel, 100% natural texture, rural farm setting, eco-friendly aesthetic --ar 4:3
+PROMPT: Pulverized Cow Dung Powder, fine brown texture, NPK rich look, organic fertilizer branding, soft earthy lighting --ar 4:3
+PROMPT: Herbal Enriched Cow Dung Compost, dark rich soil texture, green sprout growing, premium agricultural grade --ar 4:3

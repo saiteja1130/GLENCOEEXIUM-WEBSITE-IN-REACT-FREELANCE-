@@ -29,69 +29,104 @@ export function Navbar() {
   }, [location]);
 
   return (
-    <nav className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? 'glass py-3' : 'bg-white py-4 border-b border-earth-100'}`}>
-      <div className="container-custom flex items-center justify-between px-6">
-        <Link to="/" className="flex items-center gap-3">
-          <div className="w-8 h-8 bg-brand-600 rounded-lg flex items-center justify-center text-white text-lg">
-            🌱
-          </div>
-          <span className="text-xl font-bold text-brand-600 tracking-wider uppercase">
-            Glencoee xim
-          </span>
-        </Link>
-
-        {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <Link
-              key={link.path}
-              to={link.path}
-              className={`text-sm font-semibold transition-colors hover:text-brand-600 ${location.pathname === link.path ? 'text-brand-600' : 'text-earth-500'}`}
-            >
-              {link.name}
-            </Link>
-          ))}
-          <Link to="/contact" className="btn btn-primary py-2.5 px-6">
-            Request Quote
+    <div className="fixed top-0 left-0 w-full z-[60]">
+      <div className="bg-yellow-400 py-2 text-center shadow-md">
+        <p className="text-[10px] sm:text-xs font-black uppercase tracking-[0.2em] text-brand-950 flex items-center justify-center gap-2 sm:gap-4 px-4 overflow-hidden whitespace-nowrap">
+          <Star size={12} className="fill-brand-950 shrink-0 animate-pulse" />
+          <span>India's No. 1 Quality Best In India</span>
+          <span className="hidden sm:inline opacity-30">|</span>
+          <span className="hidden sm:inline">Certified Premium Exports</span>
+          <Star size={12} className="fill-brand-950 shrink-0 animate-pulse" />
+        </p>
+      </div>
+      <nav className={`w-full transition-all duration-300 ${scrolled ? 'glass py-2' : 'bg-white py-3 border-b border-earth-100'}`}>
+        <div className="container-custom flex items-center justify-between px-6">
+          <Link to="/" className="flex items-center gap-3">
+            <div className="w-8 h-8 bg-brand-600 rounded-lg flex items-center justify-center text-white text-lg">
+              🌱
+            </div>
+            <span className="text-xl font-bold text-brand-600 tracking-wider uppercase">
+              Glencoee xim
+            </span>
           </Link>
+
+          {/* Desktop Nav */}
+          <div className="hidden md:flex items-center gap-8">
+            {navLinks.map((link) => (
+              <Link
+                key={link.path}
+                to={link.path}
+                className={`text-sm font-semibold transition-colors hover:text-brand-600 ${location.pathname === link.path ? 'text-brand-600' : 'text-earth-500'}`}
+              >
+                {link.name}
+              </Link>
+            ))}
+            <Link to="/contact" className="btn btn-primary py-2.5 px-6">
+              Request Quote
+            </Link>
+          </div>
+
+          {/* Mobile Toggle */}
+          <button
+            className="md:hidden p-2 text-earth-900"
+            onClick={() => setIsOpen(!isOpen)}
+          >
+            {isOpen ? <X size={28} /> : <Menu size={28} />}
+          </button>
         </div>
 
-        {/* Mobile Toggle */}
-        <button
-          className="md:hidden p-2 text-earth-900"
-          onClick={() => setIsOpen(!isOpen)}
-        >
-          {isOpen ? <X size={28} /> : <Menu size={28} />}
-        </button>
-      </div>
-
-      {/* Mobile Nav */}
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            className="absolute top-full left-0 w-full glass md:hidden border-t border-earth-100"
-          >
-            <div className="flex flex-col p-6 gap-4">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.path}
-                  to={link.path}
-                  className={`text-lg font-medium p-2 rounded-lg transition-colors ${location.pathname === link.path ? 'bg-brand-50 text-brand-600' : 'text-earth-600'}`}
-                >
-                  {link.name}
+        {/* Mobile Nav */}
+        <AnimatePresence>
+          {isOpen && (
+            <motion.div
+              initial={{ opacity: 0, y: -20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              className="absolute top-full left-0 w-full glass md:hidden border-t border-earth-100"
+            >
+              <div className="flex flex-col p-6 gap-4">
+                {navLinks.map((link) => (
+                  <Link
+                    key={link.path}
+                    to={link.path}
+                    className={`text-lg font-medium p-2 rounded-lg transition-colors ${location.pathname === link.path ? 'bg-brand-50 text-brand-600' : 'text-earth-600'}`}
+                  >
+                    {link.name}
+                  </Link>
+                ))}
+                <Link to="/contact" className="btn btn-primary mt-2">
+                  Inquire Now
                 </Link>
-              ))}
-              <Link to="/contact" className="btn btn-primary mt-2">
-                Inquire Now
-              </Link>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </nav>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+      </nav>
+    </div>
+  );
+}
+
+export function FixedQualitySeal() {
+  return (
+    <div className="fixed top-32 right-8 z-[45] hidden xl:block pointer-events-none">
+      <motion.div
+        initial={{ opacity: 0, x: 50 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ delay: 1 }}
+        className="relative group"
+      >
+        <div className="absolute inset-0 bg-yellow-400 rounded-full blur-xl opacity-20 group-hover:opacity-40 transition-opacity animate-pulse"></div>
+        <div className="relative bg-white border-4 border-yellow-400 p-4 rounded-full shadow-2xl flex flex-col items-center justify-center w-32 h-32 text-center transform hover:scale-110 transition-transform duration-500">
+          <Star size={24} className="fill-yellow-400 text-yellow-400 mb-1" />
+          <span className="text-[10px] font-black uppercase text-brand-950 leading-tight tracking-tighter">
+            VOTED #1<br/>QUALITY<br/>INDIA
+          </span>
+          <div className="absolute -top-2 -right-2 bg-brand-600 text-white text-[8px] font-bold px-2 py-0.5 rounded-full">
+            OFFICIAL
+          </div>
+        </div>
+      </motion.div>
+    </div>
   );
 }
 

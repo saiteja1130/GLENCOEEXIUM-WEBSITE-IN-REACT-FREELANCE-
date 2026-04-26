@@ -37,7 +37,7 @@ export const products: Product[] = [
     name: "Totapuri Mango",
     shortDescription: "Distinct beak-shaped mangoes, excellent for pulping and processing.",
     fullDescription: "Known for its unique shape and sweet-tart flavor, Totapuri is the premier choice for processing. Reminding you once again, all types of mangoes are available with us.",
-    image: "https://images.unsplash.com/photo-1605027628030-9142aa459309?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/totapuri.png",
     category: "Fruits",
     features: ["Pulping Grade", "Unique Flavor", "All Varieties Available"],
     specifications: { "Variety": "Totapuri", "State": "Firm" }
@@ -47,7 +47,7 @@ export const products: Product[] = [
     name: "Dasheri Mango",
     shortDescription: "Long, yellow, and incredibly sweet Dasheri mangoes.",
     fullDescription: "Originating from Northern India, perfectly sweet and aromatic Dasheri mangoes. We supply every type of mango you need.",
-    image: "https://images.unsplash.com/photo-1620601955700-11235deed0fa?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/dasheri.jpg",
     category: "Fruits",
     features: ["Sweet", "Aromatic", "All Varieties Available"],
     specifications: { "Variety": "Dasheri", "Origin": "North India" }
@@ -57,7 +57,7 @@ export const products: Product[] = [
     name: "Premium Banana",
     shortDescription: "Energy-rich G9 and Cavendish bananas.",
     fullDescription: "Export quality bananas, naturally ripened and rich in potassium.",
-    image: "https://images.unsplash.com/photo-1571501711181-deaf0afbb3ee?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/banana.png",
     category: "Fruits",
     features: ["Energy Rich", "Healthy", "Fresh"],
     specifications: { "Type": "Cavendish", "Quality": "Export" }
@@ -67,7 +67,7 @@ export const products: Product[] = [
     name: "Fresh Apple",
     shortDescription: "Crisp and juicy apples from select orchards.",
     fullDescription: "Vibrant red apples noted for their crunchiness and balanced sweetness.",
-    image: "https://images.unsplash.com/photo-1560806887-1e4cd0b6faa6?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/apple.jpg",
     category: "Fruits",
     features: ["Crispy", "Juicy", "Nutritious"],
     specifications: { "Variety": "Royal Gala", "Quality": "Premium" }
@@ -77,7 +77,7 @@ export const products: Product[] = [
     name: "Pomegranate",
     shortDescription: "Deep red pomegranates with juicy, sweet arils.",
     fullDescription: "Premium grade pomegranates loaded with antioxidants and deep red juicy seeds.",
-    image: "https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/pomegranate.png",
     category: "Fruits",
     features: ["Antioxidant Rich", "Sweet", "Red Arils"],
     specifications: { "Variety": "Bhagwa", "Origin": "India" }
@@ -97,7 +97,7 @@ export const products: Product[] = [
     name: "Green Grapes",
     shortDescription: "Crispy and sweet green grapes.",
     fullDescription: "Refreshing, crisp green grapes perfect for snacking and exports.",
-    image: "https://images.unsplash.com/photo-1596363505729-ea2be556d773?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/green_grapes.jpg",
     category: "Fruits",
     features: ["Green", "Crispy", "Seedless"],
     specifications: { "Variety": "Thompson", "Origin": "India" }
@@ -117,7 +117,7 @@ export const products: Product[] = [
     name: "Papaya",
     shortDescription: "Sweet tropical papayas rich in enzymes.",
     fullDescription: "Deliciously sweet papayas packed with vitamins and digestive enzymes.",
-    image: "https://images.unsplash.com/photo-1617112848504-783fb7cabaa7?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/papaya.png",
     category: "Fruits",
     features: ["Tropical", "Digestive", "Sweet"],
     specifications: { "Variety": "Red Lady", "Flesh": "Orange" }
@@ -127,7 +127,7 @@ export const products: Product[] = [
     name: "Guava",
     shortDescription: "Fresh, aromatic green guavas.",
     fullDescription: "Highly nutritious guavas with a crisp texture and distinct tropical aroma.",
-    image: "https://images.unsplash.com/photo-1536511132770-e5058c7efcb1?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/guava.jpg",
     category: "Fruits",
     features: ["Vitamin C", "Crisp", "Aromatic"],
     specifications: { "Color": "Green", "Flesh": "White/Pink" }
@@ -147,7 +147,7 @@ export const products: Product[] = [
     name: "Custard Apple (Sitaphal)",
     shortDescription: "Creamy, exquisitely sweet custard apples.",
     fullDescription: "Locally sourced premium Sitaphal with sweet, creamy white flesh and incredible flavor.",
-    image: "https://images.unsplash.com/photo-1598030304671-5aa1d6f21128?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/custard_apple.jpg",
     category: "Fruits",
     features: ["Creamy", "Sweet", "Exotic"],
     specifications: { "Type": "Sitaphal", "Taste": "Very Sweet" }
@@ -159,7 +159,7 @@ export const products: Product[] = [
     name: "Sorakaya (Bottle Gourd)",
     shortDescription: "Fresh farm-grown Sorakaya.",
     fullDescription: "Tender and highly nutritious Sorakaya (Bottle Gourd), organically grown and carefully picked.",
-    image: "https://images.unsplash.com/photo-1678129712061-073004386926?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/sorakaya.jpg",
     category: "Vegetables",
     features: ["Fresh", "Organic", "Hydrating"],
     specifications: { "Local Name": "Sorakaya", "Type": "Gourd" }
@@ -169,7 +169,7 @@ export const products: Product[] = [
     name: "Bira Kaya (Ridge Gourd)",
     shortDescription: "Young, green Bira Kaya with distinct ridges.",
     fullDescription: "Premium Bira Kaya (Ridge Gourd) offering great taste and high fiber content for traditional cooking.",
-    image: "https://images.unsplash.com/photo-1595856411933-2a4faee206cb?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/birakaya.png",
     category: "Vegetables",
     features: ["High Fiber", "Traditional", "Green"],
     specifications: { "Local Name": "Bira Kaya", "Quality": "Tender" }
@@ -179,7 +179,7 @@ export const products: Product[] = [
     name: "Vankaya (Brinjal)",
     shortDescription: "Glossy, fresh purple Vankaya.",
     fullDescription: "Freshly harvested Vankaya (Brinjal/Eggplant) available in various shapes and perfect for curries.",
-    image: "https://images.unsplash.com/photo-1605335198902-60144d2d6b38?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/vankaya.jpg",
     category: "Vegetables",
     features: ["Glossy", "Farm Fresh", "Versatile"],
     specifications: { "Local Name": "Vankaya", "Variety": "Purple" }
@@ -189,7 +189,7 @@ export const products: Product[] = [
     name: "Bendakaya (Okra)",
     shortDescription: "Crispy and tender Bendakaya.",
     fullDescription: "Green and tender Bendakaya (Lady Finger) grown without harmful pesticides. Perfect for daily meals.",
-    image: "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/bendakaya.jpg",
     category: "Vegetables",
     features: ["Tender", "Green", "Healthy"],
     specifications: { "Local Name": "Bendakaya", "Type": "Okra" }
@@ -199,7 +199,7 @@ export const products: Product[] = [
     name: "Dondakaya (Ivy Gourd)",
     shortDescription: "Fresh and crisp Dondakaya.",
     fullDescription: "Small, green, and incredibly crispy Dondakaya (Ivy Gourd) directly from local farms.",
-    image: "https://images.unsplash.com/photo-1644318728956-fcd05179373d?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/dondakaya.png",
     category: "Vegetables",
     features: ["Crisp", "Fresh", "Traditional"],
     specifications: { "Local Name": "Dondakaya", "Type": "Ivy Gourd" }
@@ -209,7 +209,7 @@ export const products: Product[] = [
     name: "Kakarakaya (Bitter Gourd)",
     shortDescription: "Medicinally rich green Kakarakaya.",
     fullDescription: "Dark green, ridged Kakarakaya (Bitter Gourd) famous for managing health and distinct flavor.",
-    image: "https://images.unsplash.com/photo-1595856411933-2a4faee206cb?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/kakarakaya.jpg",
     category: "Vegetables",
     features: ["Medicinal", "Organic", "Fresh"],
     specifications: { "Local Name": "Kakarakaya", "Type": "Bitter Gourd" }
@@ -219,7 +219,7 @@ export const products: Product[] = [
     name: "Potlakaya (Snake Gourd)",
     shortDescription: "Long, traditional Potlakaya.",
     fullDescription: "Freshly cut Potlakaya (Snake Gourd), known for its light texture and unique taste.",
-    image: "https://images.unsplash.com/photo-1678129712061-073004386926?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/potlakaya.jpg",
     category: "Vegetables",
     features: ["Long", "Traditional", "Light"],
     specifications: { "Local Name": "Potlakaya", "Type": "Snake Gourd" }
@@ -239,7 +239,7 @@ export const products: Product[] = [
     name: "Ullipaya (Onion)",
     shortDescription: "Premium quality red Ullipaya.",
     fullDescription: "Dry, perfectly cured red Ullipaya (Onions) that add the perfect pungent flavor to any cuisine.",
-    image: "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/ullipaya.png",
     category: "Vegetables",
     features: ["Pungent", "Dry", "Essential"],
     specifications: { "Local Name": "Ullipaya", "Type": "Red Onion" }
@@ -249,7 +249,7 @@ export const products: Product[] = [
     name: "Pachimirchi (Green Chilli)",
     shortDescription: "Spicy and vibrant Pachimirchi.",
     fullDescription: "Freshly picked Pachimirchi (Green Chillies) to bring the heat and flavor of Telangana to your food.",
-    image: "https://images.unsplash.com/photo-1600171092672-026601a4e521?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/pachimirchi.webp",
     category: "Vegetables",
     features: ["Spicy", "Vibrant", "Fresh"],
     specifications: { "Local Name": "Pachimirchi", "Type": "Green Chilli" }
@@ -259,7 +259,7 @@ export const products: Product[] = [
     name: "Karivepaku (Curry Leaves)",
     shortDescription: "Aromatic and fresh Karivepaku.",
     fullDescription: "Essential Karivepaku (Curry Leaves) packed with unparalleled aroma and medicinal properties.",
-    image: "https://images.unsplash.com/photo-1636209590815-581d4a65bba9?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/karivepaku.png",
     category: "Vegetables",
     features: ["Aromatic", "Medicinal", "Fresh"],
     specifications: { "Local Name": "Karivepaku", "Type": "Leaves" }
@@ -269,7 +269,7 @@ export const products: Product[] = [
     name: "Kothimeera (Coriander)",
     shortDescription: "Fragrant and farm-fresh Kothimeera.",
     fullDescription: "Green and highly fragrant Kothimeera (Coriander) leaves used for garnishing and chutneys.",
-    image: "https://images.unsplash.com/photo-1588401340156-f56f4d6d6da2?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/kothimeera.jpg",
     category: "Vegetables",
     features: ["Fragrant", "Garnish", "Fresh"],
     specifications: { "Local Name": "Kothimeera", "Type": "Herb" }
@@ -281,7 +281,7 @@ export const products: Product[] = [
     name: "Turmeric Powder",
     shortDescription: "Golden, pure and aromatic turmeric.",
     fullDescription: "High-curcumin pure turmeric powder, naturally processed from the finest Indian rhizomes.",
-    image: "https://images.unsplash.com/photo-1615486171448-4fdced71eb1b?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/turmeric.png",
     category: "Spices",
     features: ["High Curcumin", "Pure", "Golden"],
     specifications: { "Form": "Powder", "Purity": "100%" }
@@ -291,7 +291,7 @@ export const products: Product[] = [
     name: "Red Chilli Powder",
     shortDescription: "Fiery red and intensely spicy chilli powder.",
     fullDescription: "Authentic, bright red chilli powder made from premium dried chillies. High heat value.",
-    image: "https://images.unsplash.com/photo-1596662951482-0c4ba74a6df6?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/red_chilli.png",
     category: "Spices",
     features: ["Spicy", "Bright Red", "Authentic"],
     specifications: { "Form": "Powder", "Heat": "High" }
@@ -301,7 +301,7 @@ export const products: Product[] = [
     name: "Coriander Powder",
     shortDescription: "Earthy and aromatic coriander powder.",
     fullDescription: "Finely ground coriander seeds offering a citrusy and earthy flavor to curries.",
-    image: "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/coriander_powder.webp",
     category: "Spices",
     features: ["Earthy", "Citrusy aroma", "Pure"],
     specifications: { "Form": "Powder", "Origin": "India" }
@@ -311,7 +311,7 @@ export const products: Product[] = [
     name: "Cumin Seeds (Jeera)",
     shortDescription: "Premium whole cumin seeds.",
     fullDescription: "Intensely aromatic whole cumin seeds, an essential base for almost every Indian dish.",
-    image: "https://images.unsplash.com/photo-1606913615951-6df7bebdd3d1?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/cumin_seeds.png",
     category: "Spices",
     features: ["Whole Seeds", "Aromatic", "Essential"],
     specifications: { "Form": "Whole", "Type": "Jeera" }
@@ -321,7 +321,7 @@ export const products: Product[] = [
     name: "Black Pepper",
     shortDescription: "Bold and pungent black peppercorns.",
     fullDescription: "The king of spices. Bold, pungent, and aromatic black peppercorns from South India.",
-    image: "https://images.unsplash.com/photo-1509358271058-acd22cc93898?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/black_pepper.png",
     category: "Spices",
     features: ["Bold", "Pungent", "King of Spices"],
     specifications: { "Form": "Whole", "Origin": "South India" }
@@ -331,7 +331,7 @@ export const products: Product[] = [
     name: "Cardamom (Elaichi)",
     shortDescription: "Fragrant green cardamom pods.",
     fullDescription: "Premium green cardamom with intense sweet and floral aromas.",
-    image: "https://images.unsplash.com/photo-1616877995166-512fb449dbdf?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/cardamom.png",
     category: "Spices",
     features: ["Floral", "Sweet Aroma", "Green Pods"],
     specifications: { "Form": "Whole", "Type": "Green" }
@@ -341,7 +341,7 @@ export const products: Product[] = [
     name: "Cloves (Laung)",
     shortDescription: "Strong, warm and sweet cloves.",
     fullDescription: "Handpicked dried flower buds with a highly aromatic, warm, and sweet flavor.",
-    image: "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/cloves.png",
     category: "Spices",
     features: ["Aromatic", "Warm", "Handpicked"],
     specifications: { "Form": "Whole", "Type": "Laung" }
@@ -351,7 +351,7 @@ export const products: Product[] = [
     name: "Cinnamon (Dalchini)",
     shortDescription: "Sweet and woody cinnamon sticks.",
     fullDescription: "High-quality cinnamon bark with a delicate, sweet, and woody flavor.",
-    image: "https://images.unsplash.com/photo-1559141042-3e2b2fbda40a?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/cinnamon.png",
     category: "Spices",
     features: ["Woody", "Sweet", "Bark"],
     specifications: { "Form": "Sticks", "Quality": "Premium" }
@@ -361,7 +361,7 @@ export const products: Product[] = [
     name: "Mustard Seeds",
     shortDescription: "Pungent black mustard seeds.",
     fullDescription: "Tiny, robust black mustard seeds used widely for tempering and pickling.",
-    image: "https://images.unsplash.com/photo-1606913615951-6df7bebdd3d1?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/mustard_seeds.png",
     category: "Spices",
     features: ["Pungent", "Tempering", "Tiny"],
     specifications: { "Form": "Whole", "Color": "Black" }
@@ -371,43 +371,43 @@ export const products: Product[] = [
     name: "Fenugreek Seeds",
     shortDescription: "Bitter-sweet golden fenugreek seeds.",
     fullDescription: "Golden-brown seeds known for their slight bitterness and numerous health benefits.",
-    image: "https://images.unsplash.com/photo-1615486171448-4fdced71eb1b?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/fenugreek_seeds.png",
     category: "Spices",
     features: ["Bitter-Sweet", "Healthy", "Golden"],
     specifications: { "Form": "Whole", "Type": "Methi" }
   },
 
-  // COFFEE & TEA
-  {
-    id: "bev-assam-tea",
-    name: "Premium Assam Tea",
-    shortDescription: "Strong, malty and full-bodied black tea.",
-    fullDescription: "Rich and robust black tea leaves sourced directly from the finest estates in Assam.",
-    image: "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&q=80&w=800",
-    category: "Coffee & Tea",
-    features: ["Strong", "Malty", "Black Tea"],
-    specifications: { "Type": "Loose Leaf", "Origin": "Assam" }
-  },
-  {
-    id: "bev-darjeeling-tea",
-    name: "Darjeeling Tea",
-    shortDescription: "The 'Champagne of Teas' with floral notes.",
-    fullDescription: "Light, floral, and highly aromatic Darjeeling tea for the perfect afternoon cup.",
-    image: "https://images.unsplash.com/photo-1563822249548-9a72b6353cd1?auto=format&fit=crop&q=80&w=800",
-    category: "Coffee & Tea",
-    features: ["Floral", "Aromatic", "Premium"],
-    specifications: { "Type": "Loose Leaf", "Origin": "Darjeeling" }
-  },
-  {
-    id: "bev-filter-coffee",
-    name: "South Indian Filter Coffee",
-    shortDescription: "Authentic roasted coffee blended with chicory.",
-    fullDescription: "The traditional strong South Indian filter coffee powder for a perfect morning brew.",
-    image: "https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=800",
-    category: "Coffee & Tea",
-    features: ["Strong", "Authentic Blend", "Roasted"],
-    specifications: { "Type": "Powder", "Blend": "Coffee & Chicory" }
-  },
+  // // COFFEE & TEA
+  // {
+  //   id: "bev-assam-tea",
+  //   name: "Premium Assam Tea",
+  //   shortDescription: "Strong, malty and full-bodied black tea.",
+  //   fullDescription: "Rich and robust black tea leaves sourced directly from the finest estates in Assam.",
+  //   image: "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&q=80&w=800",
+  //   category: "Coffee & Tea",
+  //   features: ["Strong", "Malty", "Black Tea"],
+  //   specifications: { "Type": "Loose Leaf", "Origin": "Assam" }
+  // },
+  // {
+  //   id: "bev-darjeeling-tea",
+  //   name: "Darjeeling Tea",
+  //   shortDescription: "The 'Champagne of Teas' with floral notes.",
+  //   fullDescription: "Light, floral, and highly aromatic Darjeeling tea for the perfect afternoon cup.",
+  //   image: "https://images.unsplash.com/photo-1563822249548-9a72b6353cd1?auto=format&fit=crop&q=80&w=800",
+  //   category: "Coffee & Tea",
+  //   features: ["Floral", "Aromatic", "Premium"],
+  //   specifications: { "Type": "Loose Leaf", "Origin": "Darjeeling" }
+  // },
+  // {
+  //   id: "bev-filter-coffee",
+  //   name: "South Indian Filter Coffee",
+  //   shortDescription: "Authentic roasted coffee blended with chicory.",
+  //   fullDescription: "The traditional strong South Indian filter coffee powder for a perfect morning brew.",
+  //   image: "https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=800",
+  //   category: "Coffee & Tea",
+  //   features: ["Strong", "Authentic Blend", "Roasted"],
+  //   specifications: { "Type": "Powder", "Blend": "Coffee & Chicory" }
+  // },
   {
     id: "bev-green-tea",
     name: "Organic Green Tea",
@@ -445,7 +445,7 @@ export const products: Product[] = [
     name: "Rohu Fish",
     shortDescription: "Fresh river Rohu fish.",
     fullDescription: "Highly popular freshwater Rohu fish noted for its excellent taste and nutritional value.",
-    image: "https://images.unsplash.com/photo-1511248666579-2af4e2a6d7b2?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/rohu.jpg",
     category: "Marine Products",
     features: ["Freshwater", "Popular", "Nutritious"],
     specifications: { "Type": "Fish", "Habitat": "River" }
@@ -465,7 +465,7 @@ export const products: Product[] = [
     name: "Fresh Crabs",
     shortDescription: "Meaty, hard-shell crabs.",
     fullDescription: "High-quality, meaty crabs caught fresh and processed stringently for export.",
-    image: "https://images.unsplash.com/photo-1560205847-f58c7349b1ff?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/crabs.png",
     category: "Marine Products",
     features: ["Meaty", "Export Grade", "Fresh"],
     specifications: { "Type": "Crab", "Quality": "Premium" }
@@ -475,7 +475,7 @@ export const products: Product[] = [
     name: "Pomfret Fish",
     shortDescription: "Delicate and highly sought-after Pomfret.",
     fullDescription: "Silver and Black Pomfret available, known for their delicate flavor and single bone.",
-    image: "https://images.unsplash.com/photo-1511248666579-2af4e2a6d7b2?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/pomfret.png",
     category: "Marine Products",
     features: ["Delicate Flavor", "Single Bone", "Premium"],
     specifications: { "Type": "Fish", "Variety": "Silver/Black" }
@@ -485,7 +485,7 @@ export const products: Product[] = [
     name: "Seer Fish (Vanjaram)",
     shortDescription: "Thick, fleshy King Fish.",
     fullDescription: "Also known as Vanjaram, this King Fish is famous for its thick slices and high omega-3 content.",
-    image: "https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/seer_fish.jpg",
     category: "Marine Products",
     features: ["Fleshy", "Omega-3", "King Fish"],
     specifications: { "Type": "Fish", "Cuts": "Steak/Whole" }
@@ -495,22 +495,11 @@ export const products: Product[] = [
     name: "Dried Fish",
     shortDescription: "Traditionally sun-dried seafood.",
     fullDescription: "Authentic, naturally sun-dried fish preserved using traditional salting methods without chemicals.",
-    image: "https://images.unsplash.com/photo-1622350702172-c5186b4ee9eb?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/dried_fish.jpg",
     category: "Marine Products",
     features: ["Sun-Dried", "Traditional", "Chemical Free"],
     specifications: { "Type": "Dried Seafood", "Preservation": "Salted" }
   },
-  {
-    id: "marine-squid",
-    name: "Squid (Calamari)",
-    shortDescription: "Cleaned, high-quality squid rings/tubes.",
-    fullDescription: "Tender and flavorful squid, processed and frozen rapidly to retain its ocean-fresh taste.",
-    image: "https://images.unsplash.com/photo-1579893963242-b3531bfa2550?auto=format&fit=crop&q=80&w=800",
-    category: "Marine Products",
-    features: ["Tender", "Cleaned", "Frozen"],
-    specifications: { "Type": "Squid", "Form": "Tubes/Rings" }
-  },
-
   // COW DUNG & OTHERS
   {
     id: "cow-dung-cake",
