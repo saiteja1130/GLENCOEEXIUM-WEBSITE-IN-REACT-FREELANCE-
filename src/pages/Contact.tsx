@@ -32,7 +32,9 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] text-earth-400 font-extrabold uppercase tracking-[0.2em]">Call Our Sales Team</p>
-                  <p className="text-xl font-bold text-earth-900">+91 98765 43211</p>
+                  <p className="text-lg font-bold text-earth-900">+91 63091 71771</p>
+                  <p className="text-lg font-bold text-earth-900">+91 93473 66860</p>
+                  <p className="text-lg font-bold text-earth-900">+91 99660 00069</p>
                 </div>
               </div>
               <div className="flex items-center gap-6 group">
@@ -41,7 +43,7 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] text-earth-400 font-extrabold uppercase tracking-[0.2em]">Email Inquiry</p>
-                  <p className="text-xl font-bold text-earth-900">exports@glencoeexium.com</p>
+                  <p className="text-xl font-bold text-earth-900 italic">glencoeexim@gmail.com</p>
                 </div>
               </div>
               <div className="flex items-center gap-6 group">
@@ -50,7 +52,9 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] text-earth-400 font-extrabold uppercase tracking-[0.2em]">Head Office</p>
-                  <p className="text-xl font-bold text-earth-900">Gujarat, India</p>
+                  <p className="text-sm font-bold text-earth-900 leading-relaxed">
+                    MHR House, Opp. Himalaya Book World, Plot No.501, 5th Floor, S.R Nagar, Hyderabad, Telangana - 500038.
+                  </p>
                 </div>
               </div>
             </div>

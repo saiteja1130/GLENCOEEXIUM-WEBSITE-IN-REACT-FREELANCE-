@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, MessageCircle, ArrowRight } from 'lucide-react';
+import { Menu, X, Phone, MessageCircle, ArrowRight, Star } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 const navLinks = [
@@ -36,7 +36,7 @@ export function Navbar() {
             🌱
           </div>
           <span className="text-xl font-bold text-brand-600 tracking-wider uppercase">
-            Glencoeexium
+            Glencoee xim
           </span>
         </Link>
 
@@ -104,11 +104,18 @@ export function Footer() {
             <div className="w-10 h-10 bg-brand-600 rounded-xl flex items-center justify-center">
               <span className="text-white font-bold text-xl">G</span>
             </div>
-            <span className="text-2xl font-display font-bold text-white">Glencoeexium</span>
+            <span className="text-2xl font-display font-bold text-white">Glencoee xim</span>
           </Link>
           <p className="text-earth-400 leading-relaxed">
             Leading exporters of premium organic fertilizers and bovine derivatives. Committed to sustainable agriculture and quality exports worldwide.
           </p>
+          <div className="bg-yellow-400/10 border border-yellow-400/20 p-4 rounded-xl">
+             <div className="flex items-center gap-2 text-yellow-500 mb-1">
+                <Star size={14} className="fill-yellow-500" />
+                <span className="text-[10px] font-bold uppercase tracking-widest">No. 1 Quality</span>
+             </div>
+             <p className="text-xs text-earth-300 font-medium">Ranked Best Quality India Export Partner 2026</p>
+          </div>
           <div className="flex gap-4">
             <a href="#" className="w-10 h-10 rounded-full border border-earth-700 flex items-center justify-center hover:bg-brand-600 hover:border-brand-600 transition-all">
               <Phone size={18} />
@@ -148,22 +155,26 @@ export function Footer() {
           <ul className="space-y-4 text-earth-400">
             <li className="flex items-start gap-3">
               <Phone size={18} className="mt-1 text-brand-500 shrink-0" />
-              <span>+91 98765 43210<br /><span className="text-xs">Mon - Sat: 9am - 6pm</span></span>
+              <div className="flex flex-col">
+                <span>+91 63091 71771</span>
+                <span>+91 93473 66860</span>
+                <span>+91 99660 00069</span>
+              </div>
             </li>
             <li className="flex items-start gap-3">
               <MessageCircle size={18} className="mt-1 text-brand-500 shrink-0" />
-              <span>info@glencoeexium.com</span>
+              <span>glencoeexim@gmail.com</span>
             </li>
             <li className="flex items-start gap-3 text-sm">
               <span className="w-1.5 h-1.5 rounded-full bg-brand-500 mt-2 shrink-0"></span>
-              <span>123 Organic Park, Rural Exports SEZ, Gujarat, India - 380001</span>
+              <span>MHR House, S.R Nagar, Hyderabad - 500038</span>
             </li>
           </ul>
         </div>
       </div>
       
       <div className="container-custom mt-20 pt-8 border-t border-earth-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-earth-500">
-        <p>© 2026 Glencoeexium. All rights reserved.</p>
+        <p>© 2026 Glencoee xim. All rights reserved.</p>
         <div className="flex gap-6">
           <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
           <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
@@ -177,15 +188,16 @@ export function StickyContactBar() {
   return (
     <div className="fixed bottom-0 left-0 w-full h-10 bg-brand-600 text-white flex items-center justify-center text-[10px] sm:text-[11px] font-bold tracking-wider z-[100] gap-3 sm:gap-4 md:gap-8 px-4 overflow-hidden whitespace-nowrap">
       <div className="hidden lg:flex items-center gap-1.5 shrink-0">
-        <span>📍 Global Export Office: Gujarat, India</span>
+        <span>📍 Hyderabad, Telangana - 500038</span>
       </div>
       <span className="hidden lg:block opacity-30">|</span>
-      <div className="flex items-center gap-1.5 shrink-0">
-        <span>📞 <span className="hidden sm:inline">Call Us: </span>+91 98765 43210</span>
+      <div className="flex items-center gap-2 shrink-0 bg-yellow-400 text-brand-950 px-3 py-1 rounded-full shadow-lg">
+        <Star size={12} className="fill-brand-950" />
+        <span className="scale-90 sm:scale-100">NO 1 QUALITY IN INDIA</span>
       </div>
       <span className="opacity-30">|</span>
       <div className="flex items-center gap-1.5 shrink-0">
-        <span>✉️ export@glencoeexium.com</span>
+        <span>✉️ glencoeexim@gmail.com</span>
       </div>
       <span className="hidden md:inline-block tag-organic bg-[#A7C957] text-[#1B2A1D] px-2 py-0.5 rounded ml-2 scale-90">OPEN FOR EXPORT</span>
     </div>
@@ -225,7 +237,7 @@ export function FloatingActions() {
           )}
         </AnimatePresence>
         <a
-          href="tel:+919876543210"
+          href="tel:+916309171771"
           className="w-12 h-12 bg-brand-600 text-white rounded-full flex items-center justify-center shadow-lg"
           title="Call Us"
         >

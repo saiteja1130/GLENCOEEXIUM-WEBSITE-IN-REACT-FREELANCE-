@@ -4,7 +4,7 @@ export interface Product {
   shortDescription: string;
   fullDescription: string;
   image: string;
-  category: "Organic Fertilizer" | "Bio-Organic" | "Export Grade" | "Fresh Farm Produce";
+  category: string;
   features: string[];
   specifications: Record<string, string>;
 }

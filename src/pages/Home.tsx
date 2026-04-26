@@ -1,15 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
-import { ArrowRight, Leaf, ShieldCheck, Globe, Truck, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ArrowRight, Leaf, ShieldCheck, Globe, Truck, ChevronLeft, ChevronRight, Star } from 'lucide-react';
 import { products, testimonials } from '../data';
 
 const slides = [
   {
-    tag: "Organic Solutions",
-    title: "Pure Organic Farming Solutions",
-    description: "Nourishing the earth with 100% natural and sustainable farming methods for a greener future.",
-    image: "/images/Organic%20Solutions.png",
+    tag: "Fresh Mangoes",
+    title: "Premium Handpicked Organic Mangoes",
+    description: "Experience the sweet, juicy goodness of our farm-fresh, sun-ripened authentic premium mangoes.",
+    image: "/images/mangoes_banner.png",
   },
   {
     tag: "Natural Fertilizers",
@@ -78,10 +78,14 @@ export function Home() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.3, duration: 0.8 }}
-                  className="inline-block"
+                  className="flex flex-wrap gap-4 items-center"
                 >
                   <span className="bg-brand-500/90 text-white px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-[0.2em] shadow-lg backdrop-blur-sm">
                     {slides[currentSlide].tag}
+                  </span>
+                  <span className="bg-yellow-400/90 text-brand-950 px-5 py-1.5 rounded-full text-xs font-bold uppercase tracking-[0.15em] shadow-lg backdrop-blur-sm flex items-center gap-2 border border-yellow-300/50">
+                    <Star size={14} className="fill-brand-950" />
+                    BEST QUALITY IN INDIA
                   </span>
                 </motion.div>
 
@@ -199,8 +203,14 @@ export function Home() {
                     </div>
                     <div className="space-y-3">
                       <h4 className="text-lg font-bold text-earth-900 group-hover:text-brand-600 transition-colors uppercase tracking-tight">{product.name}</h4>
+                      
+                      <div className="inline-flex items-center gap-1.5 bg-yellow-50 text-yellow-700 border border-yellow-200/60 px-2.5 py-1 rounded-md w-max">
+                        <Star size={12} className="fill-yellow-500 text-yellow-500" />
+                        <span className="text-[9px] font-bold uppercase tracking-wider">No 1 Quality • Best In India</span>
+                      </div>
+
                       <p className="text-xs text-earth-500 line-clamp-2 leading-relaxed font-medium">{product.shortDescription}</p>
-                      <span className="tag-organic scale-90 -ml-1">BEST SELLER</span>
+                      <span className="tag-organic scale-90 -ml-1 mt-1 inline-block">BEST SELLER</span>
                     </div>
                   </Link>
                 </FadeIn>
@@ -223,66 +233,175 @@ export function Home() {
                   referrerPolicy="no-referrer" 
                 />
               </div>
+              <motion.div 
+                animate={{ y: [0, -10, 0] }}
+                transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+                className="absolute -bottom-6 -right-6 bg-yellow-400 text-brand-950 p-5 rounded-2xl shadow-2xl z-10 border-4 border-white flex flex-col items-center justify-center"
+              >
+                <Star size={24} className="fill-brand-950 mb-1" />
+                <span className="text-[10px] font-black uppercase tracking-tighter text-center leading-tight">No. 1 Quality<br/>IN INDIA</span>
+              </motion.div>
             </div>
           </FadeIn>
           
           <FadeIn delay={0.2}>
             <div className="space-y-6">
-              <span className="tag-organic">Our Legacy</span>
+              <span className="tag-organic">Who We Are</span>
               <h3 className="text-4xl font-bold text-brand-600 leading-tight">Decades of Excellence in Organic Fertilization.</h3>
               <p className="text-lg text-earth-500 leading-relaxed">
-                Glencoeexium represents the finest quality cow dung products from India. We combine traditional farming wisdom with rigorous global export standards to deliver nature's best fertilizer.
+                <span className="font-bold text-earth-900">Glencoee xim</span> specializes in producing and exporting high-quality, 100% organic products sourced directly from rural farms in India. We combine traditional wisdom with rigorous global standards to deliver nature's best solutions to the world.
               </p>
-              <ul className="grid grid-cols-1 gap-4 pt-4">
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4 pb-6 border-y border-earth-100">
+                <div className="space-y-1">
+                  <h5 className="text-sm font-bold text-earth-900 uppercase tracking-tighter">Nampally Vishnu Varma</h5>
+                  <p className="text-[10px] font-bold text-brand-500 uppercase tracking-widest">B.COM • DIRECTOR</p>
+                </div>
+                <div className="space-y-1">
+                  <h5 className="text-sm font-bold text-earth-900 uppercase tracking-tighter">CHILLA SRAVAN KUMAR YADAV</h5>
+                  <p className="text-[10px] font-bold text-brand-500 uppercase tracking-widest">BBA • DIRECTOR</p>
+                </div>
+              </div>
+
+              <ul className="grid grid-cols-2 gap-4 pt-2">
                 {[
-                  "Phytosanitary Certified Exports",
-                  "Sustainable Solar-Dried Processing",
-                  "Direct From Verified Indian Farms",
-                  "Eco-Friendly Packaging Solutions"
+                  "100% Organic",
+                  "Sun-Dried Quality",
+                  "Chemical-Free",
+                  "Global Export"
                 ].map((item, i) => (
-                  <li key={i} className="flex items-center gap-3 text-earth-600 font-medium">
-                    <div className="w-2 h-2 rounded-full bg-brand-400"></div>
+                  <li key={i} className="flex items-center gap-3 text-earth-600 font-bold text-sm">
+                    <div className="w-5 h-5 rounded-full bg-brand-100 flex items-center justify-center text-brand-600">
+                      <ShieldCheck size={14} />
+                    </div>
                     {item}
                   </li>
                 ))}
               </ul>
-              <Link to="/about" className="btn btn-primary mt-6 px-10">Learn Our Story</Link>
+              <Link to="/about" className="btn btn-primary mt-6 px-10">More About Us</Link>
             </div>
           </FadeIn>
         </div>
       </section>
 
-
-      {/* Testimonials */}
-      <section className="section-padding bg-earth-50">
-        <div className="container-custom space-y-12">
-          <div className="text-center max-w-2xl mx-auto">
-            <h2 className="text-sm font-bold text-brand-600 uppercase tracking-widest mb-4">Client Voices</h2>
-            <h3 className="text-4xl font-display font-bold text-earth-900">What Global Partners Say</h3>
+      <section className="pt-20 pb-10 bg-white border-t border-earth-100">
+        <div className="container-custom space-y-16">
+          <div className="text-center max-w-2xl mx-auto px-6">
+            <h2 className="text-sm font-bold text-brand-600 uppercase tracking-widest mb-4">Our Unique Advantages</h2>
+            <h3 className="text-4xl font-display font-bold text-earth-900">Why Choose Us</h3>
           </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {testimonials.map((t, i) => (
-              <div key={t.id}>
-                <FadeIn delay={i * 0.1}>
-                  <div className="bg-white p-10 rounded-[2.5rem] shadow-sm hover:shadow-md transition-shadow flex flex-col items-center text-center space-y-6 border border-earth-100 italic">
-                    <p className="text-xl text-earth-700 leading-relaxed overflow-hidden">
-                      "{t.content}"
-                    </p>
-                    <div className="flex flex-col items-center space-y-2 pt-4 border-t border-earth-50 w-full non-italic">
-                      <img src={t.image} alt={t.name} className="w-16 h-16 rounded-full object-cover grayscale hover:grayscale-0 transition-all" referrerPolicy="no-referrer" />
-                      <h5 className="font-bold text-earth-900">{t.name}</h5>
-                      <p className="text-sm text-brand-600 font-medium">{t.role}</p>
-                    </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+            {[
+              { icon: <Leaf className="text-brand-600" />, title: "Farm-Sourced Quality", desc: "Sourced directly from farms and processed naturally to maintain purity and quality." },
+              { icon: <ShieldCheck className="text-brand-600" />, title: "Natural Processing", desc: "Carefully sun-dried and prepared without chemicals for safe and eco-friendly use." },
+              { icon: <Truck className="text-brand-600" />, title: "Export-Ready Packaging", desc: "Export-ready products with bulk supply options and flexible packaging solutions." },
+              { icon: <Globe className="text-brand-600" />, title: "Trusted Worldwide", desc: "Trusted by international clients for consistent quality and timely global delivery." }
+            ].map((item, i) => (
+              <FadeIn key={i} delay={i * 0.1}>
+                <div className="text-center space-y-4">
+                  <div className="w-16 h-16 bg-brand-50 rounded-2xl flex items-center justify-center mx-auto mb-6 transform group-hover:scale-110 transition-transform">
+                    {item.icon}
                   </div>
-                </FadeIn>
-              </div>
+                  <h4 className="font-bold text-earth-900 text-lg leading-tight">{item.title}</h4>
+                  <p className="text-sm text-earth-500 leading-relaxed font-medium">{item.desc}</p>
+                </div>
+              </FadeIn>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Contact CTA */}
+      <section className="pb-24 pt-12 bg-white overflow-hidden">
+        <div className="space-y-16">
+          <div className="text-center">
+            <h3 className="text-3xl font-display font-bold text-earth-900">Certified Excellence</h3>
+          </div>
+          <div className="relative">
+            <motion.div 
+              className="flex items-center gap-16 md:gap-32 w-max px-12"
+              animate={{ x: ["0%", "-50%"] }}
+              transition={{ 
+                duration: 35, 
+                repeat: Infinity, 
+                ease: "linear" 
+              }}
+            >
+              {[
+                { src: "/images/certs/iec.png", alt: "IEC" },
+                { src: "/images/certs/ice-gate.png", alt: "Ice-Gate" },
+                { src: "/images/certs/apeda.png", alt: "APEDA" },
+                { src: "/images/certs/fssai.png", alt: "FSSAI" },
+                { src: "/images/certs/fieo.png", alt: "FIEO" },
+                { src: "/images/certs/sbi.png", alt: "SBI" },
+                { src: "/images/certs/msme.png", alt: "MSME" },
+                { src: "/images/certs/itd.png", alt: "ITD" },
+                { src: "/images/certs/iso.png", alt: "ISO" }
+              ].concat([
+                { src: "/images/certs/iec.png", alt: "IEC" },
+                { src: "/images/certs/ice-gate.png", alt: "Ice-Gate" },
+                { src: "/images/certs/apeda.png", alt: "APEDA" },
+                { src: "/images/certs/fssai.png", alt: "FSSAI" },
+                { src: "/images/certs/fieo.png", alt: "FIEO" },
+                { src: "/images/certs/sbi.png", alt: "SBI" },
+                { src: "/images/certs/msme.png", alt: "MSME" },
+                { src: "/images/certs/itd.png", alt: "ITD" },
+                { src: "/images/certs/iso.png", alt: "ISO" }
+              ]).map((cert, i) => (
+                <div key={i} className="flex-shrink-0 transition-all duration-500">
+                  <img 
+                    src={cert.src} 
+                    alt={cert.alt} 
+                    className="h-16 md:h-20 w-auto object-contain" 
+                    onError={(e) => (e.currentTarget.style.display = 'none')}
+                  />
+                </div>
+              ))}
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section-padding bg-earth-50 overflow-hidden">
+        <div className="space-y-16">
+          <div className="text-center max-w-2xl mx-auto px-6">
+            <h2 className="text-sm font-bold text-brand-600 uppercase tracking-widest mb-4">Client Voices</h2>
+            <h3 className="text-4xl font-display font-bold text-earth-900">What Global Partners Say</h3>
+          </div>
+
+          <div className="relative">
+            <motion.div 
+              className="flex gap-8 w-max"
+              animate={{ x: ["0%", "-50%"] }}
+              transition={{ 
+                duration: 60, 
+                repeat: Infinity, 
+                ease: "linear" 
+              }}
+            >
+              {[...testimonials, ...testimonials].map((t, i) => (
+                <div key={`${t.id}-${i}`} className="w-[350px] md:w-[450px] flex-shrink-0">
+                  <div className="bg-white p-8 md:p-10 h-full rounded-[2.5rem] shadow-sm hover:shadow-lg transition-all flex flex-col items-center text-center space-y-6 border border-earth-100 italic group">
+                    <p className="text-lg text-earth-700 leading-relaxed overflow-hidden line-clamp-4">
+                      "{t.content}"
+                    </p>
+                    <div className="flex flex-col items-center space-y-2 pt-4 border-t border-earth-50 w-full non-italic mt-auto">
+                      <img 
+                        src={t.image} 
+                        alt={t.name} 
+                        className="w-16 h-16 rounded-full object-cover grayscale group-hover:grayscale-0 transition-all border-2 border-transparent group-hover:border-brand-400" 
+                        referrerPolicy="no-referrer" 
+                      />
+                      <h5 className="font-bold text-earth-900">{t.name}</h5>
+                      <p className="text-sm text-brand-600 font-medium">{t.role}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
       <section className="section-padding">
         <div className="container-custom">
           <motion.div

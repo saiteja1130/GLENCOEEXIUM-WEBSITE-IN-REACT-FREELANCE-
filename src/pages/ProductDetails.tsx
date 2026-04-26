@@ -1,7 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { products } from '../data';
-import { ChevronRight, ShieldCheck, Box, Leaf, ArrowLeft, Send } from 'lucide-react';
+import { ChevronRight, ShieldCheck, Box, Leaf, ArrowLeft, Send, Star } from 'lucide-react';
 import { PageBanner } from '../components/PageBanner';
 import { FadeIn } from '../components/FadeIn';
 
@@ -72,6 +72,12 @@ export function ProductDetails() {
                 {product.category}
               </span>
               <h1 className="text-5xl md:text-6xl font-display font-bold text-earth-900">{product.name}</h1>
+              
+              <div className="inline-flex items-center gap-2 bg-yellow-50 text-yellow-700 border border-yellow-200/60 px-4 py-2 rounded-xl">
+                <Star size={18} className="fill-yellow-500 text-yellow-500" />
+                <span className="text-xs font-bold uppercase tracking-widest text-brand-900">No 1 Quality • Best In India</span>
+              </div>
+
               <p className="text-lg text-earth-600 leading-relaxed pt-4">
                 {product.fullDescription}
               </p>
@@ -118,7 +124,7 @@ export function ProductDetails() {
                 <Send size={20} className="ml-2 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </Link>
               <a 
-                href={`https://wa.me/919876543210?text=Hi! I would like to inquire about the ${encodeURIComponent(product.name)} from Glencoeexium.`} 
+                href={`https://wa.me/+916309171771?text=Hi! I would like to inquire about the ${encodeURIComponent(product.name)} from Glencoee xim.`} 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="btn btn-outline border-earth-200 text-earth-700 font-bold tracking-tight px-10 py-5 text-lg w-full sm:w-auto"

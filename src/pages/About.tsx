@@ -36,7 +36,7 @@ export function About() {
               </h1>
               
               <p className="text-lg md:text-xl text-earth-600 leading-relaxed max-w-lg">
-                Founded on the principles of sustainability and traditional agricultural wisdom, Glencoeexium has grown from a regional producer to a trusted global exporter of premium organic fertilizers.
+                Founded on the principles of sustainability and traditional agricultural wisdom, Glencoee xim has grown from a regional producer to a trusted global exporter of premium organic fertilizers.
               </p>
               
               <div className="flex items-center gap-5 pt-4">

@@ -19,7 +19,7 @@ export function WhyChooseUs() {
           {/* Left Text Content */}
           <FadeIn className="lg:col-span-5 space-y-8">
             <div>
-              <span className="tag-organic mb-4 inline-block">Why Choose Us</span>
+              {/* <span className="tag-organic mb-4 inline-block">Why Choose Us</span> */}
               <h3 className="text-4xl md:text-5xl font-display font-bold text-earth-900 leading-[1.1]">
                 Bridging Quality<br/>
                 <span className="text-brand-600">And Sustainability.</span>
