@@ -42,9 +42,7 @@ export function Navbar() {
       <nav className={`w-full transition-all duration-300 ${scrolled ? 'glass py-2' : 'bg-white py-3 border-b border-earth-100'}`}>
         <div className="container-custom flex items-center justify-between px-6">
           <Link to="/" className="flex items-center gap-3">
-            <div className="w-8 h-8 bg-brand-600 rounded-lg flex items-center justify-center text-white text-lg">
-              🌱
-            </div>
+            <img src="/images/Logo.png" alt="GLENCOE EXIM Logo" className="h-10 w-auto" />
             <span className="text-xl font-bold text-brand-600 tracking-wider uppercase">
               GLENCOE EXIM
             </span>
@@ -135,10 +133,8 @@ export function Footer() {
     <footer className="bg-earth-900 text-earth-300 py-20 px-6 sm:px-12 lg:px-24">
       <div className="container-custom grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
         <div className="space-y-6">
-          <Link to="/" className="flex items-center gap-2">
-            <div className="w-10 h-10 bg-brand-600 rounded-xl flex items-center justify-center">
-              <span className="text-white font-bold text-xl">G</span>
-            </div>
+          <Link to="/" className="flex items-center gap-3">
+            <img src="/images/Logo.png" alt="GLENCOE EXIM Logo" className="h-10 w-auto" />
             <span className="text-2xl font-display font-bold text-white">GLENCOE EXIM</span>
           </Link>
           <p className="text-earth-400 leading-relaxed">
@@ -184,11 +180,11 @@ export function Footer() {
         <div>
           <h4 className="text-white font-display font-bold text-lg mb-6">Products</h4>
           <ul className="space-y-4">
-            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Fruits</Link></li>
-            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Vegetables</Link></li>
-            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Spices</Link></li>
-            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Coffee and tea</Link></li>
-            <li><Link to="/products" className="hover:text-brand-400 transition-colors">Marine</Link></li>
+            <li><Link to="/products#fruits" className="hover:text-brand-400 transition-colors">Fruits</Link></li>
+            <li><Link to="/products#vegetables" className="hover:text-brand-400 transition-colors">Vegetables</Link></li>
+            <li><Link to="/products#spices" className="hover:text-brand-400 transition-colors">Spices</Link></li>
+            <li><Link to="/products#coffee-&-tea" className="hover:text-brand-400 transition-colors">Coffee and tea</Link></li>
+            <li><Link to="/products#marine-products" className="hover:text-brand-400 transition-colors">Marine</Link></li>
           </ul>
         </div>
 
@@ -286,7 +282,7 @@ export function FloatingActions() {
           <Phone size={20} />
         </a>
         <a
-          href="https://wa.me/919876543210"
+          href="https://wa.me/916309171771"
           target="_blank"
           rel="noopener noreferrer"
           className="w-12 h-12 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg"

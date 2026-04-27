@@ -1,10 +1,23 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { products } from '../data';
 import { ArrowRight, BadgeCheck, Star } from 'lucide-react';
 import { PageBanner } from '../components/PageBanner';
 import { FadeIn } from '../components/FadeIn';
+import { useEffect } from 'react';
 
 export function Products() {
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    if (hash) {
+      const id = decodeURIComponent(hash.replace('#', ''));
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  }, [hash]);
+
   // Group products by category
   const groupedProducts = products.reduce((acc, product) => {
     if (!acc[product.category]) {
@@ -80,7 +93,7 @@ export function Products() {
           </div>
         </FadeIn>
         {categories.map((category) => (
-          <div key={category} className="space-y-8">
+          <div key={category} id={category.toLowerCase().replace(/\s+/g, '-')} className="space-y-8 pt-20 -mt-20">
             <div className="border-b border-earth-200 pb-4">
               <h2 className="text-3xl font-display font-bold text-brand-700">{category}</h2>
             </div>

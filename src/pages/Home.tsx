@@ -283,13 +283,17 @@ export function Home() {
                       Agriculture Offers.
                     </h3>
 
-                    <p className="text-earth-300 text-lg leading-relaxed font-medium">
-                      At{" "}
-                      <span className="text-white font-bold">GLENCOE EXIM</span>
-                      , our catalog is just the beginning. We bridge the gap
-                      between Indian fertile lands and your global requirements,
-                      fulfilling 100% of your variety needs.
-                    </p>
+                    <div className="space-y-6 text-earth-300 text-lg leading-relaxed font-medium">
+                      <p>
+                        At <span className="text-white font-bold">GLENCOE EXIM</span>, our products are just the beginning—we deliver quality, reliability, and lasting partnerships. We go beyond standard offerings to deliver tailored agricultural solutions that connect the richness of India’s fertile lands with your unique global requirements.
+                      </p>
+                      <p>
+                        With deep sourcing networks and a commitment to quality, we ensure consistent supply across a wide range of varieties—meeting 100% of your specific needs, no matter how diverse or specialized. From farm to export, every step is managed with precision, transparency, and reliability.
+                      </p>
+                      <p>
+                        Partner with <span className="text-white font-bold">GLENCOE EXIM</span> to experience seamless sourcing, dependable quality, and a supply chain designed to support your business growth worldwide.
+                      </p>
+                    </div>
 
                     <div className="flex flex-wrap gap-4 pt-4">
                       <Link
@@ -615,7 +619,7 @@ export function Home() {
                   Submit Inquiry
                 </Link>
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+916309171771"
                   className="btn border-2 border-white/30 text-white hover:bg-white/10 py-4 px-10 text-lg"
                 >
                   Call Sales

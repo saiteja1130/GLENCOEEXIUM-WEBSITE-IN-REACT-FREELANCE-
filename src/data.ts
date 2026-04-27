@@ -4,7 +4,7 @@ export const products: Product[] = [
   // FRUITS (All types of fruits, specially mentioning all mango varieties)
   {
     id: "mango-alphonso",
-    name: "Alphonso Mango",
+    name: "Alphonso Mango (అల్ఫోన్సో మామిడి)",
     shortDescription: "The king of mangoes. Note: All types of mangoes are available with us.",
     fullDescription: "Premium Alphonso mangoes, known globally for their rich, creamy, tender texture and delicate, non-fibrous, juicy pulp. We proudly offer ALL varieties of mangoes for export.",
     image: "/images/products/alphonso_mango.jpg",
@@ -14,7 +14,7 @@ export const products: Product[] = [
   },
   {
     id: "mango-banganapalli",
-    name: "Banganapalli Mango",
+    name: "Banganapalli Mango (బంగినపల్లి మామిడి)",
     shortDescription: "Sweet, fiberless, and premium quality Banganapalli mangoes.",
     fullDescription: "Large-sized mangoes with golden-yellow skin and fiberless firm flesh. Perfect for slicing and desserts. We supply all varieties of Indian mangoes.",
     image: "/images/products/banganapalli_mango.jpg",
@@ -24,7 +24,7 @@ export const products: Product[] = [
   },
   {
     id: "mango-kesar",
-    name: "Kesar Mango",
+    name: "Kesar Mango (కేసర్ మామిడి)",
     shortDescription: "Famous for its vibrant saffron color and distinct sweet flavor.",
     fullDescription: "Gir Kesar mangoes are highly sought after for their intense aroma and divine sweetness. We cater to all your mango requirements, offering every commercial variety.",
     image: "/images/products/kesar_mango.jpg",
@@ -34,7 +34,7 @@ export const products: Product[] = [
   },
   {
     id: "mango-totapuri",
-    name: "Totapuri Mango",
+    name: "Totapuri Mango (తోటపురి మామిడి)",
     shortDescription: "Distinct beak-shaped mangoes, excellent for pulping and processing.",
     fullDescription: "Known for its unique shape and sweet-tart flavor, Totapuri is the premier choice for processing. Reminding you once again, all types of mangoes are available with us.",
     image: "/images/products/totapuri.png",
@@ -44,7 +44,7 @@ export const products: Product[] = [
   },
   {
     id: "mango-dasheri",
-    name: "Dasheri Mango",
+    name: "Dasheri Mango (దసేరి మామిడి)",
     shortDescription: "Long, yellow, and incredibly sweet Dasheri mangoes.",
     fullDescription: "Originating from Northern India, perfectly sweet and aromatic Dasheri mangoes. We supply every type of mango you need.",
     image: "/images/products/dasheri.jpg",
@@ -54,7 +54,7 @@ export const products: Product[] = [
   },
   {
     id: "fruit-banana",
-    name: "Premium Banana",
+    name: "Premium Banana (అరటి పండు)",
     shortDescription: "Energy-rich G9 and Cavendish bananas.",
     fullDescription: "Export quality bananas, naturally ripened and rich in potassium.",
     image: "/images/products/banana.png",
@@ -64,7 +64,7 @@ export const products: Product[] = [
   },
   {
     id: "fruit-apple",
-    name: "Fresh Apple",
+    name: "Fresh Apple (ఆపిల్ పండు)",
     shortDescription: "Crisp and juicy apples from select orchards.",
     fullDescription: "Vibrant red apples noted for their crunchiness and balanced sweetness.",
     image: "/images/products/apple.jpg",
@@ -84,7 +84,7 @@ export const products: Product[] = [
   },
   {
     id: "fruit-grapes-black",
-    name: "Black Grapes",
+    name: "Black Grapes (నల్ల ద్రాక్ష)",
     shortDescription: "Sweet, seedless black grapes.",
     fullDescription: "Freshly harvested seedless black grapes full of flavor and nutrients.",
     image: "/images/products/black_grapes.jpg",
@@ -94,7 +94,7 @@ export const products: Product[] = [
   },
   {
     id: "fruit-grapes-green",
-    name: "Green Grapes",
+    name: "Green Grapes (పచ్చ ద్రాక్ష)",
     shortDescription: "Crispy and sweet green grapes.",
     fullDescription: "Refreshing, crisp green grapes perfect for snacking and exports.",
     image: "/images/products/green_grapes.jpg",
@@ -104,7 +104,7 @@ export const products: Product[] = [
   },
   {
     id: "fruit-watermelon",
-    name: "Watermelon",
+    name: "Watermelon (పుచ్చకాయ)",
     shortDescription: "Hydrating, sweet red-fleshed watermelons.",
     fullDescription: "Large, juicy watermelons perfect for hot seasons with incredibly sweet red flesh.",
     image: "/images/products/watermelon.jpg",
@@ -114,7 +114,7 @@ export const products: Product[] = [
   },
   {
     id: "fruit-papaya",
-    name: "Papaya",
+    name: "Papaya (బొప్పాయి పండు)",
     shortDescription: "Sweet tropical papayas rich in enzymes.",
     fullDescription: "Deliciously sweet papayas packed with vitamins and digestive enzymes.",
     image: "/images/products/papaya.png",
@@ -124,7 +124,7 @@ export const products: Product[] = [
   },
   {
     id: "fruit-guava",
-    name: "Guava",
+    name: "Guava (జామకాయ)",
     shortDescription: "Fresh, aromatic green guavas.",
     fullDescription: "Highly nutritious guavas with a crisp texture and distinct tropical aroma.",
     image: "/images/products/guava.jpg",
@@ -134,7 +134,7 @@ export const products: Product[] = [
   },
   {
     id: "fruit-orange",
-    name: "Orange",
+    name: "Orange (నారింజ పండు)",
     shortDescription: "Citrusy, sweet and tangy fresh oranges.",
     fullDescription: "Juicy oranges bursting with Vitamin C, perfect for juicing or eating fresh.",
     image: "/images/products/orange.jpg",
@@ -144,7 +144,7 @@ export const products: Product[] = [
   },
   {
     id: "fruit-custard-apple",
-    name: "Custard Apple (Sitaphal)",
+    name: "Custard Apple (సీతాఫలం)",
     shortDescription: "Creamy, exquisitely sweet custard apples.",
     fullDescription: "Locally sourced premium Sitaphal with sweet, creamy white flesh and incredible flavor.",
     image: "/images/products/custard_apple.jpg",
@@ -152,11 +152,11 @@ export const products: Product[] = [
     features: ["Creamy", "Sweet", "Exotic"],
     specifications: { "Type": "Sitaphal", "Taste": "Very Sweet" }
   },
-
+ 
   // VEGETABLES (Telangana Names)
   {
     id: "veg-sorakaya",
-    name: "Sorakaya (Bottle Gourd)",
+    name: "Bottle Gourd (సొరకాయ)",
     shortDescription: "Fresh farm-grown Sorakaya.",
     fullDescription: "Tender and highly nutritious Sorakaya (Bottle Gourd), organically grown and carefully picked.",
     image: "/images/products/sorakaya.jpg",
@@ -166,7 +166,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-birakaya",
-    name: "Bira Kaya (Ridge Gourd)",
+    name: "Ridge Gourd (బీరకాయ)",
     shortDescription: "Young, green Bira Kaya with distinct ridges.",
     fullDescription: "Premium Bira Kaya (Ridge Gourd) offering great taste and high fiber content for traditional cooking.",
     image: "/images/products/birakaya.png",
@@ -176,7 +176,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-vankaya",
-    name: "Vankaya (Brinjal)",
+    name: "Brinjal (వంకాయ)",
     shortDescription: "Glossy, fresh purple Vankaya.",
     fullDescription: "Freshly harvested Vankaya (Brinjal/Eggplant) available in various shapes and perfect for curries.",
     image: "/images/products/vankaya.jpg",
@@ -186,7 +186,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-bendakaya",
-    name: "Bendakaya (Okra)",
+    name: "Okra (బెండకాయ)",
     shortDescription: "Crispy and tender Bendakaya.",
     fullDescription: "Green and tender Bendakaya (Lady Finger) grown without harmful pesticides. Perfect for daily meals.",
     image: "/images/products/bendakaya.jpg",
@@ -196,7 +196,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-dondakaya",
-    name: "Dondakaya (Ivy Gourd)",
+    name: "Ivy Gourd (దొండకాయ)",
     shortDescription: "Fresh and crisp Dondakaya.",
     fullDescription: "Small, green, and incredibly crispy Dondakaya (Ivy Gourd) directly from local farms.",
     image: "/images/products/dondakaya.png",
@@ -206,7 +206,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-kakarakaya",
-    name: "Kakarakaya (Bitter Gourd)",
+    name: "Bitter Gourd (కాకరకాయ)",
     shortDescription: "Medicinally rich green Kakarakaya.",
     fullDescription: "Dark green, ridged Kakarakaya (Bitter Gourd) famous for managing health and distinct flavor.",
     image: "/images/products/kakarakaya.jpg",
@@ -216,7 +216,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-potlakaya",
-    name: "Potlakaya (Snake Gourd)",
+    name: "Snake Gourd (పొట్లకాయ)",
     shortDescription: "Long, traditional Potlakaya.",
     fullDescription: "Freshly cut Potlakaya (Snake Gourd), known for its light texture and unique taste.",
     image: "/images/products/potlakaya.jpg",
@@ -226,7 +226,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-tomato",
-    name: "Tomato",
+    name: "Tomato (టొమాటో)",
     shortDescription: "Red, juicy and plump farm tomatoes.",
     fullDescription: "High-quality red tomatoes picked at peak ripeness for ultimate juiciness and flavor.",
     image: "/images/products/tomato.jpg",
@@ -236,7 +236,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-ullipaya",
-    name: "Ullipaya (Onion)",
+    name: "Onion (ఉల్లిపాయ)",
     shortDescription: "Premium quality red Ullipaya.",
     fullDescription: "Dry, perfectly cured red Ullipaya (Onions) that add the perfect pungent flavor to any cuisine.",
     image: "/images/products/ullipaya.png",
@@ -246,7 +246,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-pachimirchi",
-    name: "Pachimirchi (Green Chilli)",
+    name: "Green Chilli (పచ్చిమిర్చి)",
     shortDescription: "Spicy and vibrant Pachimirchi.",
     fullDescription: "Freshly picked Pachimirchi (Green Chillies) to bring the heat and flavor of Telangana to your food.",
     image: "/images/products/pachimirchi.webp",
@@ -256,7 +256,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-karivepaku",
-    name: "Karivepaku (Curry Leaves)",
+    name: "Curry Leaves (కరివేపాకు)",
     shortDescription: "Aromatic and fresh Karivepaku.",
     fullDescription: "Essential Karivepaku (Curry Leaves) packed with unparalleled aroma and medicinal properties.",
     image: "/images/products/karivepaku.png",
@@ -266,7 +266,7 @@ export const products: Product[] = [
   },
   {
     id: "veg-kothimeera",
-    name: "Kothimeera (Coriander)",
+    name: "Coriander Leaves (కొత్తిమీర)",
     shortDescription: "Fragrant and farm-fresh Kothimeera.",
     fullDescription: "Green and highly fragrant Kothimeera (Coriander) leaves used for garnishing and chutneys.",
     image: "/images/products/kothimeera.jpg",
@@ -274,11 +274,11 @@ export const products: Product[] = [
     features: ["Fragrant", "Garnish", "Fresh"],
     specifications: { "Local Name": "Kothimeera", "Type": "Herb" }
   },
-
+ 
   // SPICES
   {
     id: "spice-cumin",
-    name: "Cumin Seeds (Jeera)",
+    name: "Cumin Seeds (జీలకర్ర)",
     shortDescription: "Premium whole cumin seeds from Rajasthan and Gujarat.",
     fullDescription: "Intensely aromatic whole cumin seeds sourced from the finest farms in Rajasthan and Gujarat. An essential base for global cuisines.",
     image: "/images/products/cumin_seeds.png",
@@ -288,7 +288,7 @@ export const products: Product[] = [
   },
   {
     id: "spice-chilli",
-    name: "Red Chilli Powder",
+    name: "Red Chilli Powder (కారం పొడి)",
     shortDescription: "Sannam S4, Byadgi, and Guntur variants available.",
     fullDescription: "Fiery red and intensely spicy chilli powder made from premium variants like Sannam S4, Byadgi, and Guntur chillies.",
     image: "/images/products/red_chilli.png",
@@ -298,7 +298,7 @@ export const products: Product[] = [
   },
   {
     id: "spice-turmeric",
-    name: "Turmeric (Haldi)",
+    name: "Turmeric (పసుపు)",
     shortDescription: "Alleppey and Madras variety turmeric with high curcumin.",
     fullDescription: "Pure and aromatic turmeric available in Alleppey and Madras varieties, known for high curcumin content.",
     image: "/images/products/turmeric.png",
@@ -308,7 +308,7 @@ export const products: Product[] = [
   },
   {
     id: "spice-black-pepper",
-    name: "Black Pepper (Kali Mirch)",
+    name: "Black Pepper (మిరియాలు)",
     shortDescription: "Bold Malabar black peppercorns.",
     fullDescription: "The king of spices. Bold, pungent, and aromatic black peppercorns sourced from the Malabar region.",
     image: "/images/products/black_pepper.png",
@@ -318,7 +318,7 @@ export const products: Product[] = [
   },
   {
     id: "spice-coriander",
-    name: "Coriander (Dhania)",
+    name: "Coriander Seeds (ధనియాలు)",
     shortDescription: "Earthy and aromatic coriander seeds and powder.",
     fullDescription: "Finely ground coriander seeds offering a citrusy and earthy flavor, essential for traditional cooking.",
     image: "/images/products/coriander_powder.webp",
@@ -328,7 +328,7 @@ export const products: Product[] = [
   },
   {
     id: "spice-ginger",
-    name: "Ginger (Adrak)",
+    name: "Ginger (అల్లం)",
     shortDescription: "Premium Cochin ginger with intense flavor.",
     fullDescription: "High-quality Cochin ginger, known for its strong aroma and sharp, spicy flavor profile.",
     image: "/images/products/ginger.jpg",
@@ -338,7 +338,7 @@ export const products: Product[] = [
   },
   {
     id: "spice-fenugreek",
-    name: "Fenugreek (Methi)",
+    name: "Fenugreek Seeds (మెంతులు)",
     shortDescription: "Bitter-sweet golden fenugreek seeds.",
     fullDescription: "Golden-brown seeds known for their slight bitterness and numerous health benefits.",
     image: "/images/products/fenugreek_seeds.png",
@@ -348,7 +348,7 @@ export const products: Product[] = [
   },
   {
     id: "spice-fennel",
-    name: "Fennel (Saunf)",
+    name: "Fennel Seeds (సోంపు)",
     shortDescription: "Sweet and aromatic fennel seeds.",
     fullDescription: "High shipment volumes to USA and Canada. Sweet, aromatic seeds used in culinary and medicinal applications.",
     image: "/images/products/fennel.jpg",
@@ -358,7 +358,7 @@ export const products: Product[] = [
   },
   {
     id: "spice-cardamom",
-    name: "Cardamom (Elaichi)",
+    name: "Cardamom (యాలకులు)",
     shortDescription: "Premium green cardamom from Kerala.",
     fullDescription: "Premium green cardamom with intense sweet and floral aromas, sourced from the lush plantations of Kerala.",
     image: "/images/products/cardamom.png",
@@ -368,7 +368,7 @@ export const products: Product[] = [
   },
   {
     id: "spice-mustard",
-    name: "Mustard Seeds/Oil",
+    name: "Mustard Seeds (ఆవాలు)",
     shortDescription: "Strong demand in USA and Australia.",
     fullDescription: "Tiny, robust mustard seeds and oil, widely used for tempering and as a flavor enhancer in global cuisines.",
     image: "/images/products/mustard_seeds.png",
@@ -376,11 +376,11 @@ export const products: Product[] = [
     features: ["Pungent", "Robust", "Premium"],
     specifications: { "Type": "Seeds/Oil", "Export": "USA/Australia" }
   },
-
+ 
   // COFFEE
   {
     id: "coffee-malabar",
-    name: "Monsooned Malabar",
+    name: "Monsooned Malabar Coffee (మలబార్ కాఫీ)",
     shortDescription: "Aged Robusta with earthy notes.",
     fullDescription: "Unique aged Robusta coffee from the Malabar coast, known for its distinct earthy profile and low acidity.",
     image: "/images/products/monsooned_malabar.jpg",
@@ -390,7 +390,7 @@ export const products: Product[] = [
   },
   {
     id: "coffee-kaapi",
-    name: "Kaapi Royale",
+    name: "Kaapi Royale (కాఫీ రాయల్)",
     shortDescription: "Premium Robusta for espresso crema.",
     fullDescription: "Premium Robusta beans perfect for creating a rich espresso crema with a bold flavor.",
     image: "/images/products/kaapi_royale.jpg",
@@ -400,7 +400,7 @@ export const products: Product[] = [
   },
   {
     id: "coffee-araku",
-    name: "Araku Valley Arabica",
+    name: "Araku Valley Arabica (అరకు వ్యాలీ అరాబికా)",
     shortDescription: "Specialty organic Arabica.",
     fullDescription: "Sustainably grown specialty organic Arabica coffee from the Araku Valley, known for its mild and fruity notes.",
     image: "/images/products/araku_arabica.jpg",
@@ -410,7 +410,7 @@ export const products: Product[] = [
   },
   {
     id: "coffee-mysore",
-    name: "Mysore Nuggets",
+    name: "Mysore Nuggets (మైసూర్ నగ్గెట్స్)",
     shortDescription: "Fine Arabica with nutty flavor.",
     fullDescription: "Premium Arabica nuggets from Mysore, offering a smooth body and a distinct nutty finish.",
     image: "/images/products/mysore_nuggets.jpg",
@@ -420,7 +420,7 @@ export const products: Product[] = [
   },
   {
     id: "coffee-coorg",
-    name: "Coorg Robusta",
+    name: "Coorg Robusta (కూర్గ్ రోబస్టా)",
     shortDescription: "Bold, high-yield export staple.",
     fullDescription: "Bold and strong Robusta coffee from Coorg, a staple in global coffee exports.",
     image: "/images/products/coorg_robusta.webp",
@@ -430,7 +430,7 @@ export const products: Product[] = [
   },
   {
     id: "coffee-chikmagalur",
-    name: "Chikmagalur Arabica",
+    name: "Chikmagalur Arabica (చిక్కమగళూరు అరాబికా)",
     shortDescription: "Mild, floral profile Arabica.",
     fullDescription: "Premium Arabica from the historic Chikmagalur region, known for its mild flavor and floral aroma.",
     image: "/images/products/chikmagalur_arabica.jpg",
@@ -440,7 +440,7 @@ export const products: Product[] = [
   },
   {
     id: "coffee-wayanad",
-    name: "Wayanad Robusta",
+    name: "Wayanad Robusta (వయనాడ్ రోబస్టా)",
     shortDescription: "Disease-resistant, strong body.",
     fullDescription: "Robust and strong-bodied coffee from Wayanad, known for its resistance and consistent quality.",
     image: "/images/products/wayanad_robusta.jpg",
@@ -450,7 +450,7 @@ export const products: Product[] = [
   },
   {
     id: "coffee-koraput",
-    name: "Koraput Arabica",
+    name: "Koraput Arabica (కోరాపుట్ అరాబికా)",
     shortDescription: "Emerging Odisha specialty.",
     fullDescription: "An emerging specialty Arabica from the Koraput region in Odisha, gaining global recognition.",
     image: "/images/products/koraput_arabica.jpg",
@@ -460,7 +460,7 @@ export const products: Product[] = [
   },
   {
     id: "coffee-bababudangiri",
-    name: "Bababudangiri Arabica",
+    name: "Bababudangiri Arabica (బాబాబుదన్ గిరి అరాబికా)",
     shortDescription: "Historic, high-altitude Arabica.",
     fullDescription: "Historic high-altitude Arabica from the birthplace of coffee in India, Bababudangiri hills.",
     image: "/images/products/bababudangiri_arabica.jpg",
@@ -470,7 +470,7 @@ export const products: Product[] = [
   },
   {
     id: "coffee-hue",
-    name: "Hue Hue Puilo",
+    name: "Hue Hue Puilo (హ్యూ హ్యూ ప్యూలో)",
     shortDescription: "Rare Robusta variant.",
     fullDescription: "A rare and sought-after Robusta variant known for its unique flavor profile.",
     image: "/images/products/hue_hue_puilo.jpg",
@@ -478,11 +478,11 @@ export const products: Product[] = [
     features: ["Rare", "Unique", "Gourmet"],
     specifications: { "Type": "Robusta", "Variety": "Hue Hue Puilo" }
   },
-
+ 
   // MARINE
   {
     id: "marine-vannamei",
-    name: "Frozen Vannamei Shrimp",
+    name: "Frozen Vannamei Shrimp (వనామీ రొయ్యలు)",
     shortDescription: "India's top exported shrimp variety.",
     fullDescription: "Premium export-quality Vannamei shrimp, frozen at source to maintain peak freshness and texture.",
     image: "/images/products/vannamei_shrimp.jpg",
@@ -492,7 +492,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-black-tiger",
-    name: "Frozen Black Tiger Shrimp",
+    name: "Frozen Black Tiger Shrimp (బ్లాక్ టైగర్ రొయ్యలు)",
     shortDescription: "Large, flavorful Black Tiger shrimp.",
     fullDescription: "Highly sought-after Black Tiger shrimp known for its large size and intense flavor.",
     image: "/images/products/black_tiger_shrimp.jpg",
@@ -502,7 +502,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-whiteleg",
-    name: "Frozen Whiteleg Shrimp",
+    name: "Frozen Whiteleg Shrimp (వైట్‌లెగ్ రొయ్యలు)",
     shortDescription: "Popular and versatile whiteleg shrimp.",
     fullDescription: "Consistent quality whiteleg shrimp, perfect for a variety of culinary applications.",
     image: "/images/products/whiteleg_shrimp.jpg",
@@ -512,7 +512,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-indian-white",
-    name: "Frozen Indian White Shrimp",
+    name: "Frozen Indian White Shrimp (తెల్ల రొయ్యలు)",
     shortDescription: "Authentic Indian white shrimp.",
     fullDescription: "Premium Indian white shrimp sourced from clean coastal waters and frozen for export.",
     image: "/images/products/indian_white_shrimp.jpg",
@@ -522,7 +522,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-ribbonfish",
-    name: "Frozen Ribbonfish",
+    name: "Frozen Ribbonfish (రిబ్బన్ ఫిష్)",
     shortDescription: "Premium finfish for global markets.",
     fullDescription: "Export-grade Ribbonfish, carefully processed and frozen to preserve its delicate flavor.",
     image: "/images/products/ribbonfish.jpg",
@@ -532,7 +532,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-mackerel",
-    name: "Frozen Indian Mackerel",
+    name: "Frozen Indian Mackerel (కానగర్తలు)",
     shortDescription: "Flavorful and nutritious mackerel.",
     fullDescription: "Freshly caught Indian Mackerel, rich in Omega-3 and perfectly frozen for export.",
     image: "/images/products/mackerel.jpg",
@@ -542,7 +542,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-squid",
-    name: "Frozen Squid",
+    name: "Frozen Squid (స్క్విడ్)",
     shortDescription: "Whole and cleaned squid varieties.",
     fullDescription: "Premium quality squid available in whole or cleaned versions for diverse market needs.",
     image: "/images/products/squid.jpg",
@@ -552,7 +552,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-cuttlefish",
-    name: "Frozen Cuttlefish",
+    name: "Frozen Cuttlefish (కటిల్ ఫిష్)",
     shortDescription: "Whole or sliced cuttlefish.",
     fullDescription: "Export-quality cuttlefish processed into whole or slice forms as per requirement.",
     image: "/images/products/cuttlefish.jpg",
@@ -562,7 +562,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-octopus",
-    name: "Frozen Octopus",
+    name: "Frozen Octopus (అక్టోపస్)",
     shortDescription: "Premium frozen octopus.",
     fullDescription: "Carefully selected and frozen octopus, maintaining its natural texture and flavor.",
     image: "/images/products/octopus.jpg",
@@ -572,7 +572,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-dry-shrimp",
-    name: "Dried Shrimp",
+    name: "Dried Shrimp (ఎండు రొయ్యలు)",
     shortDescription: "Value-added sun-dried shrimp.",
     fullDescription: "Traditionally sun-dried shrimp, offering an intense flavor and long shelf life.",
     image: "/images/products/dried_shrimp.jpg",
@@ -582,7 +582,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-fish-meal",
-    name: "Fish Meal and Shrimp Feed",
+    name: "Fish Meal (చేపల మేత)",
     shortDescription: "High-protein aquatic feed.",
     fullDescription: "Premium grade fish meal and shrimp feed for sustainable aquaculture.",
     image: "/images/products/fish_meal.jpg",
@@ -592,7 +592,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-lobster",
-    name: "Live/Chilled Lobsters",
+    name: "Live/Chilled Lobsters (రొయ్యలు - లోబ్స్టర్స్)",
     shortDescription: "Premium lobsters for gourmet markets.",
     fullDescription: "Freshly caught live or chilled lobsters, processed for premium global markets.",
     image: "/images/products/lobsters.jpg",
@@ -602,7 +602,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-hilsa",
-    name: "Basmati Patta (Hilsa Fish)",
+    name: "Basmati Patta / Hilsa Fish (పులస చేప)",
     shortDescription: "The king of fish, Hilsa.",
     fullDescription: "Premium Hilsa fish, highly valued for its unique taste and delicate texture.",
     image: "/images/products/hilsa_fish.jpg",
@@ -612,7 +612,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-pangasius",
-    name: "Freshwater Pangasius (Panga)",
+    name: "Freshwater Pangasius (పంగేసియస్ చేప)",
     shortDescription: "Versatile freshwater fish.",
     fullDescription: "Hygienically farmed Pangasius fish, known for its mild flavor and white fillets.",
     image: "/images/products/pangasius.png",
@@ -622,7 +622,7 @@ export const products: Product[] = [
   },
   {
     id: "marine-aquarium",
-    name: "Ornamental Aquarium Fish",
+    name: "Ornamental Aquarium Fish (అలంకరణ చేపలు)",
     shortDescription: "Vibrant ornamental fish for export.",
     fullDescription: "A wide variety of vibrant and healthy ornamental aquarium fish for global markets.",
     image: "/images/products/aquarium_fish.jpg",
@@ -633,7 +633,7 @@ export const products: Product[] = [
   // COW DUNG & OTHERS
   {
     id: "cow-dung-cake",
-    name: "Cow Dung Cake",
+    name: "Cow Dung Cake (పిడకలు)",
     shortDescription: "Traditional sun-dried organic fuel and soil conditioner.",
     fullDescription: "Authentic, sun-dried cow dung cakes prepared using traditional methods. Ideal for organic farming.",
     image: "/images/cow_dung_cake.png",
@@ -643,7 +643,7 @@ export const products: Product[] = [
   },
   {
     id: "cow-dung-powder",
-    name: "Cow Dung Powder",
+    name: "Cow Dung Powder (ఆవు పేడ పొడి)",
     shortDescription: "Premium pulverized organic fertilizer.",
     fullDescription: "Our Cow Dung Powder is processed from pure organic cow dung, dried under controlled conditions.",
     image: "/images/cow_dung_powder.png",
@@ -653,7 +653,7 @@ export const products: Product[] = [
   },
   {
     id: "cow-dung-herbal-compost",
-    name: "Cow Dung Herbal Compost",
+    name: "Cow Dung Herbal Compost (ఆయుర్వేద ఎరువు)",
     shortDescription: "Enriched organic compost infused with herbs.",
     fullDescription: "A specialized organic fertilizer combining cow dung compost with herbal enhancements.",
     image: "/images/cow_dung_herbal_compost.png",
